@@ -5,346 +5,272 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-11-28T06:27:35.385Z</updated>
+  <updated>2026-11-29T06:28:12.954Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/swyx/status/2126528949073453544</id>
+    <id>https://x.com/swyx/status/2126922536336425038</id>
     <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2126528949073453544" rel="alternate" />
-    <published>2026-11-28T04:09:45.000Z</published>
-    <updated>2026-11-28T04:09:45.000Z</updated>
+    <link href="https://x.com/swyx/status/2126922536336425038" rel="alternate" />
+    <published>2026-11-29T06:13:43.000Z</published>
+    <updated>2026-11-29T06:13:43.000Z</updated>
     <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">@michellechen https://t.co/ldgYNSN8lY</content>
+    <content type="text">@namespacelabs @20thr @southpolesteve claude + cloudflare + namespace = &amp;lt;3
+
+https://t.co/elUNK6smEL
+
+nice https://t.co/On6vl1HkNv</content>
   </entry>
   <entry>
-    <id>https://x.com/swyx/status/2126528882262348003</id>
+    <id>https://x.com/garrytan/status/2126917621669101575</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2126917621669101575" rel="alternate" />
+    <published>2026-11-29T05:54:11.000Z</published>
+    <updated>2026-11-29T05:54:11.000Z</updated>
+    <author><name>Garry Tan</name></author>
+    <category term="twitter" />
+    <content type="text">YC is already this ✌️ https://t.co/PwsIEeQLBf</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2126892227586863557</id>
     <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2126528882262348003" rel="alternate" />
-    <published>2026-11-28T04:09:29.000Z</published>
-    <updated>2026-11-28T04:09:29.000Z</updated>
+    <link href="https://x.com/swyx/status/2126892227586863557" rel="alternate" />
+    <published>2026-11-29T04:13:17.000Z</published>
+    <updated>2026-11-29T04:13:17.000Z</updated>
     <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">worthwhile talk on whats going on with the neolab reinventions https://t.co/OHtWw6m1Vp https://t.co/gJ228bXl5V</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2126522235334832346</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2126522235334832346" rel="alternate" />
-    <published>2026-11-28T03:43:04.000Z</published>
-    <updated>2026-11-28T03:43:04.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">https://t.co/utPSHkHtFx</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2126503317786530105</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2126503317786530105" rel="alternate" />
-    <published>2026-11-28T02:27:54.000Z</published>
-    <updated>2026-11-28T02:27:54.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Everyday is breakthrough day</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2126494096793760032</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2126494096793760032" rel="alternate" />
-    <published>2026-11-28T01:51:15.000Z</published>
-    <updated>2026-11-28T01:51:15.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">I have to confess that instead of turkey we had wagyu hotpot for Thanksgiving. It was delicious.
+    <content type="text">mildly disagree in that ive been finding imagegen models more &quot;creative&quot; and &quot;aesthetic&quot; in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of &quot;normal&quot; app work. 
 
-(eating the leftovers now)</content>
+a simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2126483723759882600</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2126483723759882600" rel="alternate" />
-    <published>2026-11-28T01:10:02.000Z</published>
-    <updated>2026-11-28T01:10:02.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">GTA 6: Lucia is a much better character than Jason. Jason is boring as hell and feels like he was meant to be a player avatar.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/mattturck/status/2126477464947892367</id>
-    <title>Matt Turck (@mattturck)</title>
-    <link href="https://x.com/mattturck/status/2126477464947892367" rel="alternate" />
-    <published>2026-11-28T00:45:10.000Z</published>
-    <updated>2026-11-28T00:45:10.000Z</updated>
-    <author><name>Matt Turck</name></author>
-    <category term="twitter" />
-    <content type="text">It’s really quite obvious why agents will accelerate the economy. 
-
-Thanksgiving, without agents: food coma, watch Netflix, some work, too tired 
-
-Thanksgiving, with agents:  that, plus email a bunch of electricians for that long overdue home project, plus Black Friday shopping, plus, plus, plus 
-
-Multiply by millions of others doing the same, the economic impact is gigantic.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thenanyu/status/2126468550437261706</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2126468550437261706" rel="alternate" />
-    <published>2026-11-28T00:09:44.000Z</published>
-    <updated>2026-11-28T00:09:44.000Z</updated>
-    <author><name>Nan Yu</name></author>
-    <category term="twitter" />
-    <content type="text">I wish the larping would stop</content>
-  </entry>
-  <entry>
-    <id>https://www.youtube.com/@LatentSpacePod</id>
-    <title>Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i</title>
-    <link href="https://www.youtube.com/@LatentSpacePod" rel="alternate" />
-    <published>2026-11-27T22:19:18.000Z</published>
-    <updated>2026-11-27T22:19:18.000Z</updated>
-    <author><name>Latent Space</name></author>
-    <category term="podcast" />
-    <content type="text">But if you make them too hard, they become evals. [laughs] Right? Uh, and if you make them too easy, they&apos;re, they&apos;re worthless.
-
-So you need to make them just hard enough that they&apos;re a few steps away from what the model can do today, so they&apos;re trainable, and efficiently trainable. [upbeat music] Okay, we&apos;re here at AIE Code.
-
-First podcast of the day, uh, with Gabe Greenberg, CEO of G2I. Glad to be here. Always a pleasure. Uh, this is the first ever co-organized conference between AIE with a ...</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2126434620816384451</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2126434620816384451" rel="alternate" />
-    <published>2026-11-27T21:54:55.000Z</published>
-    <updated>2026-11-27T21:54:55.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Wow! @floraai is incredible, so this is high praise https://t.co/w31uccw3hF</content>
-  </entry>
-  <entry>
-    <id>https://x.com/nikunj/status/2126422715905311210</id>
-    <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2126422715905311210" rel="alternate" />
-    <published>2026-11-27T21:07:37.000Z</published>
-    <updated>2026-11-27T21:07:37.000Z</updated>
-    <author><name>Nikunj Kothari</name></author>
-    <category term="twitter" />
-    <content type="text">If I was a journalist posting revenue numbers from “hot” startups, this is the number one question I’d ask. 
-
-But then I won’t have a job anymore since no one is a) incentivized to give this to me and b) ever want to talk to me again 😂
-
-My DMs are on fire regardless! https://t.co/tHa9KqaGT4</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2126416639344472142</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2126416639344472142" rel="alternate" />
-    <published>2026-11-27T20:43:28.000Z</published>
-    <updated>2026-11-27T20:43:28.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">I love asking agents to investigate and describe the never-seen-before simulated universe they&apos;re in. https://t.co/pLBfp8Mzxt</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thenanyu/status/2126406463803592972</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2126406463803592972" rel="alternate" />
-    <published>2026-11-27T20:03:02.000Z</published>
-    <updated>2026-11-27T20:03:02.000Z</updated>
-    <author><name>Nan Yu</name></author>
-    <category term="twitter" />
-    <content type="text">https://t.co/D30u3ko1NB https://t.co/CPVPked3GP</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thenanyu/status/2126404412604334391</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2126404412604334391" rel="alternate" />
-    <published>2026-11-27T19:54:53.000Z</published>
-    <updated>2026-11-27T19:54:53.000Z</updated>
-    <author><name>Nan Yu</name></author>
-    <category term="twitter" />
-    <content type="text">you met me at a very chinese time in my life https://t.co/jIJdhzRmcQ</content>
-  </entry>
-  <entry>
-    <id>https://x.com/danshipper/status/2126397711033438535</id>
+    <id>https://x.com/danshipper/status/2126858909289947276</id>
     <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2126397711033438535" rel="alternate" />
-    <published>2026-11-27T19:28:15.000Z</published>
-    <updated>2026-11-27T19:28:15.000Z</updated>
+    <link href="https://x.com/danshipper/status/2126858909289947276" rel="alternate" />
+    <published>2026-11-29T02:00:53.000Z</published>
+    <updated>2026-11-29T02:00:53.000Z</updated>
     <author><name>Dan Shipper</name></author>
     <category term="twitter" />
-    <content type="text">if you like me have looked at the exponential increase in AI capabilities you see in graphs with awe, fear, and foreboding
+    <content type="text">agree
 
-I wrote about why they’re an effective way to measure AI capabilities in a lab. And why they’re nonsense when used to predict the future of human work: https://t.co/DTnGiO0SZs</content>
+https://t.co/FbiDB2RAsO https://t.co/TIzz2o1ALr</content>
   </entry>
   <entry>
-    <id>https://x.com/levie/status/2126389098227376238</id>
-    <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2126389098227376238" rel="alternate" />
-    <published>2026-11-27T18:54:02.000Z</published>
-    <updated>2026-11-27T18:54:02.000Z</updated>
-    <author><name>Aaron Levie</name></author>
+    <id>https://x.com/amasad/status/2126858681723887988</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2126858681723887988" rel="alternate" />
+    <published>2026-11-29T01:59:59.000Z</published>
+    <updated>2026-11-29T01:59:59.000Z</updated>
+    <author><name>Amjad Masad</name></author>
     <category term="twitter" />
-    <content type="text">This is the diffusion challenge and opportunity in a nutshell. Most people will probably get stuck with the use-cases that initially wowed them with AI, and have little incentive to move onto the next thing that will unlock another level of productivity.
-
-Even a large number of organizations can get stuck by being “satisfied” with AI gains, well before having full blown agents that can do any amount of work in the background or agent swarms that can take on complex, ambiguous problems.
-
-Much of this comes down to the technical complexity of implementing the architectures around this. Despite lots of effort to simplify the UXes, there’s still a lot of system work, data pipelines, MCPs, and security that needs to be worked through to get the most out of agents. But even when you’re done with that, you still need to redesign your workflow or process overall to get the full benefits from agents.
-
-This is why there’s so much opportunity to be an organization that figures this out early. It’s also why there’s going to be massive services and FDE opportunities right now as well, since most companies can’t do this on their own.</content>
+    <content type="text">Update from Edwin at Anthropic: https://t.co/cDVuvs6hRf</content>
   </entry>
   <entry>
-    <id>https://x.com/trq212/status/2126386936579600522</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2126386936579600522" rel="alternate" />
-    <published>2026-11-27T18:45:26.000Z</published>
-    <updated>2026-11-27T18:45:26.000Z</updated>
-    <author><name>Thariq</name></author>
+    <id>https://x.com/thenanyu/status/2126845350178882007</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2126845350178882007" rel="alternate" />
+    <published>2026-11-29T01:07:01.000Z</published>
+    <updated>2026-11-29T01:07:01.000Z</updated>
+    <author><name>Nan Yu</name></author>
     <category term="twitter" />
-    <content type="text">this is also a call for evals</content>
+    <content type="text">Re-endorement of @ControlPanelFT</content>
   </entry>
   <entry>
-    <id>https://x.com/trq212/status/2126386934918651919</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2126386934918651919" rel="alternate" />
-    <published>2026-11-27T18:45:26.000Z</published>
-    <updated>2026-11-27T18:45:26.000Z</updated>
-    <author><name>Thariq</name></author>
+    <id>https://x.com/thenanyu/status/2126838891537944830</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2126838891537944830" rel="alternate" />
+    <published>2026-11-29T00:41:21.000Z</published>
+    <updated>2026-11-29T00:41:21.000Z</updated>
+    <author><name>Nan Yu</name></author>
     <category term="twitter" />
-    <content type="text">for example I asked both Claude (left) and Codex (right) to generate images for this tweet 
+    <content type="text">Every couple of months I unhide the &quot;for you&quot; tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. 
 
-Claude&apos;s looks better and has thought about the problem ore (+creativity, +endurance) but Codex sticks to the spirit of what I want more (+ wisdom, +alignment) https://t.co/RQVXsJ3R2O</content>
+It was good once during @nikitabier&apos;s reign but sadly that time has ended</content>
   </entry>
   <entry>
-    <id>https://x.com/trq212/status/2126386932989210714</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2126386932989210714" rel="alternate" />
-    <published>2026-11-27T18:45:25.000Z</published>
-    <updated>2026-11-27T18:45:25.000Z</updated>
-    <author><name>Thariq</name></author>
-    <category term="twitter" />
-    <content type="text">Models should be scored more like an RPG stat sheet than a leaderboard. https://t.co/dVkFqXXgNE</content>
-  </entry>
-  <entry>
-    <id>https://x.com/ryolu_/status/2126382726400123137</id>
-    <title>Ryo Lu (@ryolu_)</title>
-    <link href="https://x.com/ryolu_/status/2126382726400123137" rel="alternate" />
-    <published>2026-11-27T18:28:42.000Z</published>
-    <updated>2026-11-27T18:28:42.000Z</updated>
-    <author><name>Ryo Lu</name></author>
-    <category term="twitter" />
-    <content type="text">https://t.co/HwqaRnpRNp</content>
-  </entry>
-  <entry>
-    <id>https://x.com/ryolu_/status/2126382660780167304</id>
-    <title>Ryo Lu (@ryolu_)</title>
-    <link href="https://x.com/ryolu_/status/2126382660780167304" rel="alternate" />
-    <published>2026-11-27T18:28:27.000Z</published>
-    <updated>2026-11-27T18:28:27.000Z</updated>
-    <author><name>Ryo Lu</name></author>
-    <category term="twitter" />
-    <content type="text">the race is not inevitable
-
-last year was fun.
-
-the models weren&apos;t that good yet, so i had to care about every detail. i pushed each thing until it had my thoughts and my designs. the tool helped. i did the driving.
-
-now the roles have flipped. we describe and watch things come back finished. we used to drive our dreams. more and more, we just watch.
-
-we set out to make things that give us more freedom. now we&apos;re racing toward something we might not be able to control.
-
-recursive self-improvement. intelligence building more intelligence, until we&apos;re no longer the ones who understand what&apos;s happening.
-
-that&apos;s the end game. the point where nobody is driving.
-
-the big labs are racing to get there first. the same system that cures a disease could design a new virus, or find every hole in the internet all at once. only the selected few with access could do anything about it.
-
-and somehow the possibility of losing everything we love becomes an argument for going faster.
-
-because someone else might get there first, and they might be less careful.
-because the company needs to survive.
-because too much money is already committed.
-
-everyone has a good reason to keep going toward an outcome nobody wants. so we call it inevitable. then nobody has to answer for it.
-
-but a race is made of decisions. someone approves the budget. someone decides the next model will help build the one after it.
-
-and we practice living inside the race long before we build it at the scale of civilization.
-
-sleep becomes recovery for work. friendship becomes a network. curiosity has to become a project before we let ourselves spend time on it.
-
-we get very rational. we start acting like the machines we&apos;re building.
-
-even our feelings have to defend themselves.
-why are you sad? is that useful?
-
-sometimes the feeling is how i begin to find out.
-
-there&apos;s a line in Zhuangzi.
-大知閑閑，小知閒閒。
-
-great knowledge is wide and unhurried. small knowledge is busy, always measuring.
-
-i don&apos;t think you can hurry your way to the first kind.
-
-i moved to Taipei to slow down and experience life.
-
-walking around Da&apos;an. going into a cafe, or a cheap buffet. meeting new friends by accident, who brought me to a shisha bar. a 24-hour tea house, talking about life and the world we&apos;re in. getting closer to someone and feeling my heart beat faster...
-
-none of it was planned. none of it would show up in a report.
-
-i don&apos;t want to become so certain about where i&apos;m going that nothing can reach me along the way.
-
-there&apos;s a tree in Zhuangzi too. a carpenter walks past a giant oak and calls it useless wood.
-
-that night the tree comes to him in a dream. the fruit trees you call useful get stripped every year, it says. being of no use is how i got to grow this big.
-
-the race looks at the world the way the carpenter looks at the tree. a night in a tea house is useless wood. so is a feeling you can&apos;t explain yet.
-
-that&apos;s most of what i want to protect.
-
-and there&apos;s a cook. after nineteen years his knife moves fast and easy, because he follows the openings between the joints. but at a hard knot, he slows down. when it&apos;s done, he stands there holding the knife and looks around.
-
-the people building these systems are some of the best cooks alive. this is the hardest knot anyone has come to. it&apos;s where a master slows down.
-
-we cloned a sheep thirty years ago, and we still don&apos;t clone people.
-
-we can slow down. change direction. decide something isn&apos;t worth building, even if it would make someone very rich.
-
-a probability can help us think about a risk. it can&apos;t decide what we have the right to risk on behalf of everyone else.
-
-i want what we build to stay answerable to the people who have to live with it. most of them will never be in the room.
-
-there are no stands in this race. whatever happens, happens to us.
-
-i&apos;d like the people in that room to come out and sit for a while. it&apos;s harder to gamble with ordinary life once you&apos;ve spent an evening in the middle of it.
-
-the tea house is open all night.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2126355734720135215</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2126355734720135215" rel="alternate" />
-    <published>2026-11-27T16:41:27.000Z</published>
-    <updated>2026-11-27T16:41:27.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">Also, I still have a few Claude Max ($100 value) codes left for my newsletter&apos;s annual subscription, plus $600+ in codes for other top AI tools like Granola, Lovable, and more.
-
-Subscribe here to support my writing: https://t.co/aK8JeKZXgV https://t.co/uK7SHbK1VA</content>
-  </entry>
-  <entry>
-    <id>https://x.com/nikunj/status/2126326428522442812</id>
+    <id>https://x.com/nikunj/status/2126833887896887591</id>
     <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2126326428522442812" rel="alternate" />
-    <published>2026-11-27T14:45:00.000Z</published>
-    <updated>2026-11-27T14:45:00.000Z</updated>
+    <link href="https://x.com/nikunj/status/2126833887896887591" rel="alternate" />
+    <published>2026-11-29T00:21:28.000Z</published>
+    <updated>2026-11-29T00:21:28.000Z</updated>
     <author><name>Nikunj Kothari</name></author>
     <category term="twitter" />
-    <content type="text">The greatest tragedy right now in Silicon Valley that NO one wants to talk about is how some startups are &quot;reselling&quot; compute and calling it revenue.. not inference, just straight up selling compute to other companies. And, no their primary business is NOT selling compute. 
+    <content type="text">Hope you got out today ✌️ https://t.co/0ZBdlcoS7A</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2126821295296036897</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2126821295296036897" rel="alternate" />
+    <published>2026-11-28T23:31:25.000Z</published>
+    <updated>2026-11-28T23:31:25.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">feed back here https://t.co/hGxDgbh8B7
 
-In this era, where everyone wants to show high &quot;annualized run rate&quot; growth as that&apos;s the story that gets marked up, companies are now being even more creative in how to lump &quot;revenue&quot; into a month.
+and his talk here https://t.co/wnqtVH1GzU
 
-It started with GMV-like revenue with low margins, then inference at negative gross margins and now straight up reselling compute. All lumped into a tidy &quot;ARR&quot;. 
+love what detail they were able to share!</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thenanyu/status/2126814733441589457</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2126814733441589457" rel="alternate" />
+    <published>2026-11-28T23:05:21.000Z</published>
+    <updated>2026-11-28T23:05:21.000Z</updated>
+    <author><name>Nan Yu</name></author>
+    <category term="twitter" />
+    <content type="text">A trillion dollars of capital investment for this https://t.co/cTltUn4bh4 https://t.co/TPkUY5MjRD</content>
+  </entry>
+  <entry>
+    <id>https://x.com/levie/status/2126799282208710821</id>
+    <title>Aaron Levie (@levie)</title>
+    <link href="https://x.com/levie/status/2126799282208710821" rel="alternate" />
+    <published>2026-11-28T22:03:57.000Z</published>
+    <updated>2026-11-28T22:03:57.000Z</updated>
+    <author><name>Aaron Levie</name></author>
+    <category term="twitter" />
+    <content type="text">There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.
 
-Naive investors will lap it up since it allows them to pass deals through IC, and seed investors will celebrate their markups - but zero shot this ends well.</content>
+Once models are either better AI researchers than any person, or at least able to magnify the effort of any researcher 10X or 100X, we clearly will experience a very different rate of capability improvement. 
+
+Other than access to compute (which will keep coming online), the rate of AI progress generally is rate limited by training data, evals, and new research ideas. All of which AI will help accelerate dramatically, in the form of generating new data or evals, running far more experiments than humans could, improving training pipelines, and so on. 
+
+This is going to clearly have a massive impact on AI progress. Just in the past year alone coding has gone from kind of passable to clearly equivalent to expert engineers in a variety of categories. Now imagine that for bio, cyber, science, legal, finance, and many other fields.
+
+Even this won’t likely lead to all the hypothesized outcomes in the letter, it’s clear that we’re entering a very different period of AI progress than the past couple of years.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2126769862618050569</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2126769862618050569" rel="alternate" />
+    <published>2026-11-28T20:07:03.000Z</published>
+    <updated>2026-11-28T20:07:03.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters.
+
+We&apos;re using @Fourthwall to print them on soft, cotton kids&apos; tees in 5 colors and sizes.
+
+Her first three designs are Stay Cool, Purrfect Hug, and Nap Time 😅
+
+It&apos;s just $15 per shirt (+ shipping).
+
+Go check out her store and get your child a tee for the holidays: https://t.co/3B38liJ1au</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2126748772466298885</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2126748772466298885" rel="alternate" />
+    <published>2026-11-28T18:43:15.000Z</published>
+    <updated>2026-11-28T18:43:15.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">.@PaulSolt has been testing GPT 6.2 the most out of everyone I follow. I admire his persistence.
+
+I tried to use it again too last night. Unfortunately, 6.2 is still lazy and doesn&apos;t follow through. 
+
+I think it&apos;s a degradation for everyday use like how Claude 5 was a degradation.
+
+Will mostly stick to GPT 6.1 (in addition to Neon/Opus) and wait for 6.3.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2126744236087468258</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2126744236087468258" rel="alternate" />
+    <published>2026-11-28T18:25:13.000Z</published>
+    <updated>2026-11-28T18:25:13.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.
+
+Selling a subscription behind some website or app with a login and a database doesn&apos;t work anymore (at least for people who are familiar with AI harnesses).
+
+I think there&apos;s a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?
+
+What do folks think? Who&apos;s doing this well?</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2126732153560170710</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2126732153560170710" rel="alternate" />
+    <published>2026-11-28T17:37:12.000Z</published>
+    <updated>2026-11-28T17:37:12.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.
+
+I hope this is some weird artifact of safety training and not some intentional design decision.
+
+https://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2126714529098658114</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2126714529098658114" rel="alternate" />
+    <published>2026-11-28T16:27:10.000Z</published>
+    <updated>2026-11-28T16:27:10.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">I think this is going to be especially true of outcomes.
+
+e.g. &quot;make a billion dollar saas company, make no mistakes&quot;
+
+the AI will need to be 100x more effective than the most best CEOs in order for you to believe that their pivot into toothbrushes for dogs makes sense.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2126714527873991069</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2126714527873991069" rel="alternate" />
+    <published>2026-11-28T16:27:10.000Z</published>
+    <updated>2026-11-28T16:27:10.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2126714525894533192</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2126714525894533192" rel="alternate" />
+    <published>2026-11-28T16:27:10.000Z</published>
+    <updated>2026-11-28T16:27:10.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">The margin of error we give AIs is 100x less than that of a human.
+
+A single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/mattturck/status/2126711130697703808</id>
+    <title>Matt Turck (@mattturck)</title>
+    <link href="https://x.com/mattturck/status/2126711130697703808" rel="alternate" />
+    <published>2026-11-28T16:13:40.000Z</published>
+    <updated>2026-11-28T16:13:40.000Z</updated>
+    <author><name>Matt Turck</name></author>
+    <category term="twitter" />
+    <content type="text">Best hope for France’s next president. Not perfect but no-nonsense and liberal in the right ways.  Let’s go. https://t.co/W0pvx2aVma</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2126703532082639356</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2126703532082639356" rel="alternate" />
+    <published>2026-11-28T15:43:28.000Z</published>
+    <updated>2026-11-28T15:43:28.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">Read through the SALP letter last night and worked with Claude to paint the most salient points into a deck 🎨 https://t.co/qhpApVDaLU</content>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/watch?v=qjPcaZf_plo</id>
+    <title>Latent Space: How Clay Builds GTM Agents — Jeff Barg, Head of AI</title>
+    <link href="https://www.youtube.com/watch?v=qjPcaZf_plo" rel="alternate" />
+    <published>2026-11-26T22:44:44.000Z</published>
+    <updated>2026-11-26T22:44:44.000Z</updated>
+    <author><name>Latent Space</name></author>
+    <category term="podcast" />
+    <content type="text">We have a, a company data set of 40 million companies. You can imagine just asking a question like, &quot;Is this customer a good fit for my product or service?&quot;
+
+And you could run that across every company in the world, and it comes out to, I think, around 1,500 bucks. Our users hate our model selector. I think most, most customers, like, don&apos;t wanna see it.
+
+Like, they&apos;re upset when they see it. We explicitly don&apos;t want our agent to be markedly better than just using Clay and CloudCode. We were doi...</content>
   </entry>
 </feed>
