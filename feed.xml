@@ -5,281 +5,288 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-11-30T06:40:33.384Z</updated>
+  <updated>2026-12-01T06:40:55.876Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/swyx/status/2127281826184265814</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2127281826184265814" rel="alternate" />
-    <published>2026-11-30T06:01:25.000Z</published>
-    <updated>2026-11-30T06:01:25.000Z</updated>
-    <author><name>Swyx</name></author>
+    <id>https://x.com/thsottiaux/status/2127647342405054646</id>
+    <title>Thibault Sottiaux (@thsottiaux)</title>
+    <link href="https://x.com/thsottiaux/status/2127647342405054646" rel="alternate" />
+    <published>2026-12-01T06:13:50.000Z</published>
+    <updated>2026-12-01T06:13:50.000Z</updated>
+    <author><name>Thibault Sottiaux</name></author>
     <category term="twitter" />
-    <content type="text">ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish,  ignorant and you can do/deserve better 
-
-https://t.co/coTMYoGoKo
-
-talk to a finance guy for 2 seconds</content>
+    <content type="text">Global reset tomorrow around 4pm PST. We&apos;re so back</content>
   </entry>
   <entry>
-    <id>https://x.com/swyx/status/2127263202841182681</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2127263202841182681" rel="alternate" />
-    <published>2026-11-30T04:47:24.000Z</published>
-    <updated>2026-11-30T04:47:24.000Z</updated>
-    <author><name>Swyx</name></author>
+    <id>https://x.com/garrytan/status/2127642910153900324</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2127642910153900324" rel="alternate" />
+    <published>2026-12-01T05:56:14.000Z</published>
+    <updated>2026-12-01T05:56:14.000Z</updated>
+    <author><name>Garry Tan</name></author>
     <category term="twitter" />
-    <content type="text">wild https://t.co/mEjHOajZVp</content>
+    <content type="text">GBrain is open source and you can self host
+
+The fastest to having it work is hosted GBrain at https://t.co/8Rhn51BZGP https://t.co/NJDiCViskJ</content>
   </entry>
   <entry>
-    <id>https://x.com/nikunj/status/2127261837637148904</id>
+    <id>https://x.com/thsottiaux/status/2127632122823549130</id>
+    <title>Thibault Sottiaux (@thsottiaux)</title>
+    <link href="https://x.com/thsottiaux/status/2127632122823549130" rel="alternate" />
+    <published>2026-12-01T05:13:22.000Z</published>
+    <updated>2026-12-01T05:13:22.000Z</updated>
+    <author><name>Thibault Sottiaux</name></author>
+    <category term="twitter" />
+    <content type="text">Should we rebrand Codex to Cursor</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thsottiaux/status/2127630384460668973</id>
+    <title>Thibault Sottiaux (@thsottiaux)</title>
+    <link href="https://x.com/thsottiaux/status/2127630384460668973" rel="alternate" />
+    <published>2026-12-01T05:06:27.000Z</published>
+    <updated>2026-12-01T05:06:27.000Z</updated>
+    <author><name>Thibault Sottiaux</name></author>
+    <category term="twitter" />
+    <content type="text">2027 will be the year of codex cloud. Teams that take the 5 mins to set it up seem to be quite a bit more productive than teams developing locally. https://t.co/KF8x3YcLoc</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2127626224759714115</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2127626224759714115" rel="alternate" />
+    <published>2026-12-01T04:49:56.000Z</published>
+    <updated>2026-12-01T04:49:56.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">4 years of chatgpt. i remember exactly where i was and what i was wearing.
+
+“low key research preview” my ass https://t.co/VxGw0wV8gc</content>
+  </entry>
+  <entry>
+    <id>https://x.com/steipete/status/2127619116639162653</id>
+    <title>Peter Steinberger (@steipete)</title>
+    <link href="https://x.com/steipete/status/2127619116639162653" rel="alternate" />
+    <published>2026-12-01T04:21:41.000Z</published>
+    <updated>2026-12-01T04:21:41.000Z</updated>
+    <author><name>Peter Steinberger</name></author>
+    <category term="twitter" />
+    <content type="text">The most impressive part if this story is that it all was done with GPT Instant. https://t.co/N7EjC3pa7M</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2127608222068695370</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2127608222068695370" rel="alternate" />
+    <published>2026-12-01T03:38:23.000Z</published>
+    <updated>2026-12-01T03:38:23.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">Why is @theinformation still running this dumb ad? https://t.co/yM1GdIME6u</content>
+  </entry>
+  <entry>
+    <id>https://x.com/steipete/status/2127601591977164996</id>
+    <title>Peter Steinberger (@steipete)</title>
+    <link href="https://x.com/steipete/status/2127601591977164996" rel="alternate" />
+    <published>2026-12-01T03:12:03.000Z</published>
+    <updated>2026-12-01T03:12:03.000Z</updated>
+    <author><name>Peter Steinberger</name></author>
+    <category term="twitter" />
+    <content type="text">I did this for 18 months.
+
+Eventually realized ~everyone’s building the same thing and whatever’s hard/slow now will be easy/fast in n+1 time.
+
+Been fun tho. https://t.co/wHWWmXuw57</content>
+  </entry>
+  <entry>
+    <id>https://x.com/danshipper/status/2127586565237150117</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2127586565237150117" rel="alternate" />
+    <published>2026-12-01T02:12:20.000Z</published>
+    <updated>2026-12-01T02:12:20.000Z</updated>
+    <author><name>Dan Shipper</name></author>
+    <category term="twitter" />
+    <content type="text">disturbing lack of annie dillard on here https://t.co/vd7pp86YpI</content>
+  </entry>
+  <entry>
+    <id>https://x.com/danshipper/status/2127563872374796323</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2127563872374796323" rel="alternate" />
+    <published>2026-12-01T00:42:10.000Z</published>
+    <updated>2026-12-01T00:42:10.000Z</updated>
+    <author><name>Dan Shipper</name></author>
+    <category term="twitter" />
+    <content type="text">i have a benchmark task where i ask models to turn a full-length book into a 3D world + story
+
+sort of the equivalent of a sparknotes, but as a 3d game
+
+here&apos;s a visual comparison of where Claude vs. GPT models spent time
+
+SO telling: https://t.co/TPxVGNMm7B</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2127562833680544097</id>
     <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2127261837637148904" rel="alternate" />
-    <published>2026-11-30T04:41:59.000Z</published>
-    <updated>2026-11-30T04:41:59.000Z</updated>
+    <link href="https://x.com/nikunj/status/2127562833680544097" rel="alternate" />
+    <published>2026-12-01T00:38:02.000Z</published>
+    <updated>2026-12-01T00:38:02.000Z</updated>
     <author><name>Nikunj Kothari</name></author>
     <category term="twitter" />
-    <content type="text">Played with a LOT of products this past week.. but none wilder than this one. 
-
-This will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P</content>
+    <content type="text">New Zoom background just dropped for work.. (cc @lolawajs &amp;amp; @mhdempsey) https://t.co/NHZUK75Q7c</content>
   </entry>
   <entry>
-    <id>https://x.com/garrytan/status/2127259402340389114</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2127259402340389114" rel="alternate" />
-    <published>2026-11-30T04:32:18.000Z</published>
-    <updated>2026-11-30T04:32:18.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Hats off to the Gemini model training team to be sure
-
-Neon is special</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2127257333114036375</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2127257333114036375" rel="alternate" />
-    <published>2026-11-30T04:24:05.000Z</published>
-    <updated>2026-11-30T04:24:05.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Switched my agent swarm to Neon but hitting rate limits even on our enterprise key *sigh* https://t.co/8SrygnVCuY</content>
-  </entry>
-  <entry>
-    <id>https://x.com/adityaag/status/2127254094570029210</id>
-    <title>Aditya Agarwal (@adityaag)</title>
-    <link href="https://x.com/adityaag/status/2127254094570029210" rel="alternate" />
-    <published>2026-11-30T04:11:13.000Z</published>
-    <updated>2026-11-30T04:11:13.000Z</updated>
-    <author><name>Aditya Agarwal</name></author>
-    <category term="twitter" />
-    <content type="text">The universe does not owe us anything. This root thought that the universe should be governed by simple laws/interactions is just human cope.
-
-I think the real beauty is in our ability to construct machines/tools/abstractions to actually understand something of such complexity</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2127235086038995064</id>
+    <id>https://x.com/petergyang/status/2127543291755610555</id>
     <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2127235086038995064" rel="alternate" />
-    <published>2026-11-30T02:55:41.000Z</published>
-    <updated>2026-11-30T02:55:41.000Z</updated>
+    <link href="https://x.com/petergyang/status/2127543291755610555" rel="alternate" />
+    <published>2026-11-30T23:20:23.000Z</published>
+    <updated>2026-11-30T23:20:23.000Z</updated>
     <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">I think the type of newsletter posts I want to read (vs get my agent to read) are really personal and vulnerable essays that create some emotional response in me.
+    <content type="text">And just to not vague post here&apos;s one example:
 
-If it&apos;s pure news/advice/tips, I rather get my agent to read it and then I can question the AI to get more details. 
+Humans fundamentally are lazy and don&apos;t want to read too much. They want the tl:dr version unless it&apos;s something they&apos;re reading to get some emotion out of the content.
 
-I rarely write personal essays, but I notice that they tend to get the most email replies. Maybe I should do more.</content>
+Agents are the opposite - they&apos;ll happily read 100+ pages and parse everything and (as far as I know) they don&apos;t give a crap about emotions or feelings.</content>
   </entry>
   <entry>
-    <id>https://x.com/swyx/status/2127227032551792874</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2127227032551792874" rel="alternate" />
-    <published>2026-11-30T02:23:41.000Z</published>
-    <updated>2026-11-30T02:23:41.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">tweeting this chart on thanksgiving week is wild. https://t.co/FNMlFX0EHm https://t.co/YXKLUHp5bG</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2127190298052968806</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2127190298052968806" rel="alternate" />
-    <published>2026-11-29T23:57:42.000Z</published>
-    <updated>2026-11-29T23:57:42.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">This is the one issue that censorship, cancellation, and AI/algorithmic manipulation remains acceptable. 
-
-Woke 2.0: https://t.co/gmK7LacAbp</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2127185069630713936</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2127185069630713936" rel="alternate" />
-    <published>2026-11-29T23:36:56.000Z</published>
-    <updated>2026-11-29T23:36:56.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.
-
-Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.
-
-It’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science &amp; engineering skill is now commoditizing.
-
-The leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2127129272435548259</id>
+    <id>https://x.com/petergyang/status/2127542229313196080</id>
     <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2127129272435548259" rel="alternate" />
-    <published>2026-11-29T19:55:13.000Z</published>
-    <updated>2026-11-29T19:55:13.000Z</updated>
+    <link href="https://x.com/petergyang/status/2127542229313196080" rel="alternate" />
+    <published>2026-11-30T23:16:09.000Z</published>
+    <updated>2026-11-30T23:16:09.000Z</updated>
     <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">Great advice https://t.co/kJlswTfR3v</content>
+    <content type="text">Most of the takes I see on how to adjust for newsletters &quot;dying&quot; are &quot;just write better content people want to read.&quot;
+
+I think that&apos;s certainly true but there&apos;s also a fundamental shift going on where we&apos;ll soon see agents consume more content vs. people.
+
+Making your content good for agents is fundamentally different from making it good for humans. 
+
+Agents already read most code and websites - it&apos;s not going to be different for newsletters.
+
+As a writer, you have to think about both types of customers.</content>
   </entry>
   <entry>
-    <id>https://x.com/amasad/status/2127126504438214988</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2127126504438214988" rel="alternate" />
-    <published>2026-11-29T19:44:13.000Z</published>
-    <updated>2026-11-29T19:44:13.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">The Paradox of AI-Accelerated Science
-
-My current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).
-
-There’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.
-
-But searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.
-
-I haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.
-
-There’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.
-
-It would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/levie/status/2127123010494865813</id>
+    <id>https://x.com/levie/status/2127539948891050155</id>
     <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2127123010494865813" rel="alternate" />
-    <published>2026-11-29T19:30:20.000Z</published>
-    <updated>2026-11-29T19:30:20.000Z</updated>
+    <link href="https://x.com/levie/status/2127539948891050155" rel="alternate" />
+    <published>2026-11-30T23:07:06.000Z</published>
+    <updated>2026-11-30T23:07:06.000Z</updated>
     <author><name>Aaron Levie</name></author>
     <category term="twitter" />
-    <content type="text">This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.
+    <content type="text">“For real-world key sizes, the method is still dramatically slower than the methods that already exist. We tested whether it could be extended to pose a practical threat to widely-deployed security schemes—it could not.”
 
-Integrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.
-
-Platforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. 
-
-When it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.
-
-This is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.</content>
+The Internet survives another day. https://t.co/NglagGun0i</content>
   </entry>
   <entry>
-    <id>https://x.com/trq212/status/2127117052590891357</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2127117052590891357" rel="alternate" />
-    <published>2026-11-29T19:06:39.000Z</published>
-    <updated>2026-11-29T19:06:39.000Z</updated>
-    <author><name>Thariq</name></author>
+    <id>https://x.com/steipete/status/2127518604203864384</id>
+    <title>Peter Steinberger (@steipete)</title>
+    <link href="https://x.com/steipete/status/2127518604203864384" rel="alternate" />
+    <published>2026-11-30T21:42:17.000Z</published>
+    <updated>2026-11-30T21:42:17.000Z</updated>
+    <author><name>Peter Steinberger</name></author>
     <category term="twitter" />
-    <content type="text">videos like this but for explaining a legacy codebase https://t.co/vVXq5nWbBb</content>
+    <content type="text">Cursor-&amp;gt; Grok Build rename is a puzzling move. Grok brand to me is low-guardrails, unhinged NSFW anime Annie, not a serious enterprise product.</content>
   </entry>
   <entry>
-    <id>https://x.com/rauchg/status/2127116788391616847</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2127116788391616847" rel="alternate" />
-    <published>2026-11-29T19:05:36.000Z</published>
-    <updated>2026-11-29T19:05:36.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
+    <id>https://x.com/claudeai/status/2127510156435169708</id>
+    <title>Claude (@claudeai)</title>
+    <link href="https://x.com/claudeai/status/2127510156435169708" rel="alternate" />
+    <published>2026-11-30T21:08:43.000Z</published>
+    <updated>2026-11-30T21:08:43.000Z</updated>
+    <author><name>Claude</name></author>
     <category term="twitter" />
-    <content type="text">The emergent creativity resulting from @uisdk has greatly surpassed my expectations. Great work by @kostyniuk00: https://t.co/SbppgWDg8y  https://t.co/HWL45yx8WB</content>
+    <content type="text">Admins decide whether it&apos;s on for their organization.
+
+Read more: https://t.co/m4s3KQ2Oiw</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2127103998767579172</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2127103998767579172" rel="alternate" />
-    <published>2026-11-29T18:14:47.000Z</published>
-    <updated>2026-11-29T18:14:47.000Z</updated>
-    <author><name>Peter Yang</name></author>
+    <id>https://x.com/claudeai/status/2127510153205608636</id>
+    <title>Claude (@claudeai)</title>
+    <link href="https://x.com/claudeai/status/2127510153205608636" rel="alternate" />
+    <published>2026-11-30T21:08:42.000Z</published>
+    <updated>2026-11-30T21:08:42.000Z</updated>
+    <author><name>Claude</name></author>
     <category term="twitter" />
-    <content type="text">Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren&apos;t called Trump accounts</content>
+    <content type="text">Projects are now in beta on Team and Enterprise plans.
+
+Give Claude a large job, like answering an RFP or a code migration, and it splits the work into threads and runs them in parallel. https://t.co/KrYDjPeH9Z</content>
   </entry>
   <entry>
-    <id>https://x.com/thenanyu/status/2127097685966819830</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2127097685966819830" rel="alternate" />
-    <published>2026-11-29T17:49:42.000Z</published>
-    <updated>2026-11-29T17:49:42.000Z</updated>
-    <author><name>Nan Yu</name></author>
+    <id>https://x.com/mattturck/status/2127493223421460805</id>
+    <title>Matt Turck (@mattturck)</title>
+    <link href="https://x.com/mattturck/status/2127493223421460805" rel="alternate" />
+    <published>2026-11-30T20:01:26.000Z</published>
+    <updated>2026-11-30T20:01:26.000Z</updated>
+    <author><name>Matt Turck</name></author>
     <category term="twitter" />
-    <content type="text">Is the google banhammer problem mitigated by creating a dedicated Gmail act?</content>
+    <content type="text">The depth of the cyber issue ahead of us is hard to fathom (from Dario).  AI will hopefully fix the issues it identifies, but the ride is going to be bumpy for a while. https://t.co/j29lBVXO1c</content>
   </entry>
   <entry>
-    <id>https://x.com/zarazhangrui/status/2127090614806393265</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2127090614806393265" rel="alternate" />
-    <published>2026-11-29T17:21:36.000Z</published>
-    <updated>2026-11-29T17:21:36.000Z</updated>
-    <author><name>Zara Zhang</name></author>
+    <id>https://x.com/sama/status/2127482054468386835</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2127482054468386835" rel="alternate" />
+    <published>2026-11-30T19:17:03.000Z</published>
+    <updated>2026-11-30T19:17:03.000Z</updated>
+    <author><name>Sam Altman</name></author>
     <category term="twitter" />
-    <content type="text">Curious: how many people want to make talking videos but have procrastinated forever because 
-
-- you’re self-conscious about how you look on camera 
-- you’re worried about not having a great environment/lighting to film in
-- you think it requires professional equipment that you don’t have</content>
+    <content type="text">(For example, I don&apos;t really know how to make a prediction like this for the next 4 years.) https://t.co/Ud9pvTR4tZ</content>
   </entry>
   <entry>
-    <id>https://x.com/nikunj/status/2127051541094002935</id>
-    <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2127051541094002935" rel="alternate" />
-    <published>2026-11-29T14:46:20.000Z</published>
-    <updated>2026-11-29T14:46:20.000Z</updated>
-    <author><name>Nikunj Kothari</name></author>
+    <id>https://x.com/sama/status/2127481816756216165</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2127481816756216165" rel="alternate" />
+    <published>2026-11-30T19:16:06.000Z</published>
+    <updated>2026-11-30T19:16:06.000Z</updated>
+    <author><name>Sam Altman</name></author>
     <category term="twitter" />
-    <content type="text">Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! 
+    <content type="text">ChatGPT launched 4 years ago today.
 
-For this session, we&apos;ll be chatting about all money.. agent payments, commerce, company formation, taxes and more. 
+AI has progressed astonishingly far from this bumbling preview. Society has something genuinely great.
 
-Same format as always:
-&gt; 60 minute sessions (IRL only) in SF
-&gt; For the first 45 mins, I get to ask the guest spicy questions about their expertise
-&gt; For the last 15 mins, they get to ask me anything they want to learn about venture
-&gt; All off the record, chatham house rules
-&gt; Open to 15 guests who listen in and can ask some of their own questions
-
-Register here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew</content>
+I&apos;m excited for the next 4 years too, but with more reservations. We must proceed with some limits that ensure people remain in control. https://t.co/F0uWRIdNmi</content>
   </entry>
   <entry>
-    <id>https://x.com/garrytan/status/2127035767616876652</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2127035767616876652" rel="alternate" />
-    <published>2026-11-29T13:43:40.000Z</published>
-    <updated>2026-11-29T13:43:40.000Z</updated>
-    <author><name>Garry Tan</name></author>
+    <id>https://x.com/danshipper/status/2127477880775164332</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2127477880775164332" rel="alternate" />
+    <published>2026-11-30T19:00:28.000Z</published>
+    <updated>2026-11-30T19:00:28.000Z</updated>
+    <author><name>Dan Shipper</name></author>
     <category term="twitter" />
-    <content type="text">You can just find planets now
+    <content type="text">frontier AI writing output has passed a critical point recently: it&apos;s actually good enough to use as a professional writer
 
-The era of the gentleman scientist is here
-
-https://t.co/4IH34YuEqV https://t.co/5iYYA9N8RP</content>
+@lauraentis compiled all of the best practices from top internet writers @every and elsewhere to help you get started:
+https://t.co/sVyHieKkkM https://t.co/lczylfgkdG</content>
   </entry>
   <entry>
-    <id>https://www.youtube.com/watch?v=_wLzJINt9iQ</id>
-    <title>No Priors: Superintelligence Needs the Physical World with CEO and Co-Founder of Arda Bob McGrew</title>
-    <link href="https://www.youtube.com/watch?v=_wLzJINt9iQ" rel="alternate" />
-    <published>2026-11-19T11:44:00.000Z</published>
-    <updated>2026-11-19T11:44:00.000Z</updated>
-    <author><name>No Priors</name></author>
+    <id>https://www.youtube.com/watch?v=wxGF8K5Yk-0</id>
+    <title>Latent Space: 🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research</title>
+    <link href="https://www.youtube.com/watch?v=wxGF8K5Yk-0" rel="alternate" />
+    <published>2026-11-30T18:51:36.000Z</published>
+    <updated>2026-11-30T18:51:36.000Z</updated>
+    <author><name>Latent Space</name></author>
     <category term="podcast" />
-    <content type="text">Speaker 1 | 00:00 - 00:17
-If you look around outside, how different is anything from ten years ago before AI happened? Not very different at all. The first time you were in your Waymo, you thought to yourself, this is amazing. Probably the third time you&apos;re in your Waymo, you&apos;re like, man, this traffic sucks. We need to break out of this pure focus on the digital world and go to the physical world.
+    <content type="text">So you can go brain dead, right? And, you know, this happens, like people fall in some ice and, you know, like their brain will basically stop having any electrical activity for several minutes.
 
-Speaker 1 | 00:17 - 00:22
-I don&apos;t think you are actually gonna be able to get to superintelligenc...</content>
+But then they&apos;re revived in some fortunate cases, right? And they&apos;re basically the same person.
+
+You know, this is kind of a very extreme experiment which tells you, okay, I mean, the state of the brain is obviously super important. That&apos;s again, what it&apos;s doing, is it&apos;s generating electrical activity.
+...</content>
+  </entry>
+  <entry>
+    <id>https://x.com/sama/status/2127475421830852976</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2127475421830852976" rel="alternate" />
+    <published>2026-11-30T18:50:41.000Z</published>
+    <updated>2026-11-30T18:50:41.000Z</updated>
+    <author><name>Sam Altman</name></author>
+    <category term="twitter" />
+    <content type="text">We need limits on how smart superintelligence can get relative to people; these limits can increase over time as confidence in safety measures increases and as human capabilities grow.
+
+We need this because we must ensure that people remain in control of the future.
+
+AI systems vastly beyond our understanding may also be beyond our control. In the immediate term, the limiters on progress will be around monitorability and alignment, but soon society will have to decide how much smarter than people we are comfortable with AI becoming, and this is a very deep question.
+
+This is a high-level idea, and the details will matter a lot, but it seems quite important.  It is not a natural position for me to be excited about, but I am. I love technology, and I love technological acceleration, but I love people more.
+
+https://t.co/DrJH4BF1jE</content>
   </entry>
 </feed>
