@@ -5,276 +5,289 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-12-06T06:28:02.738Z</updated>
+  <updated>2026-12-07T06:39:35.422Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/rauchg/status/2129406860239520128</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2129406860239520128" rel="alternate" />
-    <published>2026-12-06T02:45:32.000Z</published>
-    <updated>2026-12-06T02:45:32.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
+    <id>https://x.com/swyx/status/2129799456371687777</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2129799456371687777" rel="alternate" />
+    <published>2026-12-07T04:45:34.000Z</published>
+    <updated>2026-12-07T04:45:34.000Z</updated>
+    <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verifications for each release. It&apos;s a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… https://t.co/M2WSZxMaoK</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2129401771231785389</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2129401771231785389" rel="alternate" />
-    <published>2026-12-06T02:25:19.000Z</published>
-    <updated>2026-12-06T02:25:19.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">I would consider this a real canary for true ASI https://t.co/cvveAdMSwf</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2129401196611793354</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2129401196611793354" rel="alternate" />
-    <published>2026-12-06T02:23:02.000Z</published>
-    <updated>2026-12-06T02:23:02.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Bring back the SAT. The University of California system must re-dedicate itself to academic excellence and merit instead of convenient virtue signaling https://t.co/wqjZ2cH9ZD</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2129391942257746216</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2129391942257746216" rel="alternate" />
-    <published>2026-12-06T01:46:15.000Z</published>
-    <updated>2026-12-06T01:46:15.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Cool! Will keep getting faster :) https://t.co/dsayFoW73d</content>
-  </entry>
-  <entry>
-    <id>https://x.com/joshwoodward/status/2129386299610267982</id>
-    <title>Josh Woodward (@joshwoodward)</title>
-    <link href="https://x.com/joshwoodward/status/2129386299610267982" rel="alternate" />
-    <published>2026-12-06T01:23:50.000Z</published>
-    <updated>2026-12-06T01:23:50.000Z</updated>
-    <author><name>Josh Woodward</name></author>
-    <category term="twitter" />
-    <content type="text">✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations, and better layout precision.
+    <content type="text">chinese
 
-Over time, our Gemini iOS chat view controller had ballooned to 64k lines of architectural debt and paper cuts. One of our engineers rewrote it to 6k lines. 90% less code. Metrics are up across the board. Arm your engineers with the incredible Gemini 4 models!
-
-We have multiple rewrites like this happening across the app right now. More soon!</content>
+https://t.co/r2jZUyKf6X</content>
   </entry>
   <entry>
-    <id>https://x.com/amasad/status/2129380162903130561</id>
+    <id>https://x.com/petergyang/status/2129785122526519305</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2129785122526519305" rel="alternate" />
+    <published>2026-12-07T03:48:37.000Z</published>
+    <updated>2026-12-07T03:48:37.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">I have seen alot of politicians post about Jacky along the lines of &quot;my heart goes out to...&quot; and &quot;my thoughts and prayers are with...&quot; 
+
+I have not seen a single one list what specific policies they&apos;re actually going to fight for to make sure this doesn&apos;t happen again and to make NYC&apos;s subways safe.
+
+It&apos;s hard not to be disillusioned by all this.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2129777539749122390</id>
     <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2129380162903130561" rel="alternate" />
-    <published>2026-12-06T00:59:27.000Z</published>
-    <updated>2026-12-06T00:59:27.000Z</updated>
+    <link href="https://x.com/amasad/status/2129777539749122390" rel="alternate" />
+    <published>2026-12-07T03:18:29.000Z</published>
+    <updated>2026-12-07T03:18:29.000Z</updated>
     <author><name>Amjad Masad</name></author>
     <category term="twitter" />
-    <content type="text">These new avatars from Nuance Labs seems to have barely crossed the uncanny valley and it’s unlocking a new level of AI psychosis https://t.co/acGfVLlEoa</content>
+    <content type="text">Self-Improving Software https://t.co/7Q0BA4RjOU</content>
   </entry>
   <entry>
-    <id>https://x.com/rauchg/status/2129347953827668189</id>
+    <id>https://x.com/amasad/status/2129772254515143085</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2129772254515143085" rel="alternate" />
+    <published>2026-12-07T02:57:29.000Z</published>
+    <updated>2026-12-07T02:57:29.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">Respect to the Anything team for what they built and thank you for entrusting us with your users.
+
+To the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa</content>
+  </entry>
+  <entry>
+    <id>https://x.com/levie/status/2129770794431746428</id>
+    <title>Aaron Levie (@levie)</title>
+    <link href="https://x.com/levie/status/2129770794431746428" rel="alternate" />
+    <published>2026-12-07T02:51:41.000Z</published>
+    <updated>2026-12-07T02:51:41.000Z</updated>
+    <author><name>Aaron Levie</name></author>
+    <category term="twitter" />
+    <content type="text">Such a huge opportunity in the implementation layer of AI right now. 
+
+Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. 
+
+Most organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.
+
+Few companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. 
+
+One of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. 
+
+In every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2129742732054921540</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2129742732054921540" rel="alternate" />
+    <published>2026-12-07T01:00:10.000Z</published>
+    <updated>2026-12-07T01:00:10.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">I asked @jsnnsa at @spawn: &quot;Are you worried about the ROI of spending $3M / month on tokens?&quot;
+
+His answer:
+
+We track the ROI of every token very carefully, in a way you couldn&apos;t do with human labor. We know where every token was spent and whether it was regrettable or worth it.
+
+But we&apos;re actually more worried about the opportunity cost of not spending enough [on tokens].
+
+If we got conservative and spent only a little on tokens, maybe we aren&apos;t able to do iOS as fast. Or maybe the first big superhuman AI game isn&apos;t built on Spawn.
+
+So our main goal is to figure out how many dollars of tokens we can deploy productively.&quot;
+
+📌 Watch our full episode here: https://t.co/DQer8P4J21</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2129739138832408954</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2129739138832408954" rel="alternate" />
+    <published>2026-12-07T00:45:53.000Z</published>
+    <updated>2026-12-07T00:45:53.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.
+
+Also getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2129725398141542786</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2129725398141542786" rel="alternate" />
+    <published>2026-12-06T23:51:17.000Z</published>
+    <updated>2026-12-06T23:51:17.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..
+
+(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.
+
+Had so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. 
+
+It’s not perfect by any means but early feedback is positive from the six founders that I sent this to. 
+
+Try it and roast / give feedback! 
+
+https://t.co/MKLOY13b5Q</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2129719320594812968</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2129719320594812968" rel="alternate" />
+    <published>2026-12-06T23:27:08.000Z</published>
+    <updated>2026-12-06T23:27:08.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">🆕 The Case for AI Systems Engineering
+
+https://t.co/aNzQH4acgK
+
+&quot;Software is solved&quot;
+&quot;Taste is the bottleneck&quot;
+&quot;Ambition is the bottleneck&quot;
+&quot;Try my skill, it changes everything&quot;
+&quot;Introducing NewModel, our most powerful model yet&quot;
+
+Cool... but fundamentally unserious!
+
+AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. 
+
+new talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96
+
+thanks for having me!</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2129682794674827401</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2129682794674827401" rel="alternate" />
+    <published>2026-12-06T21:02:00.000Z</published>
+    <updated>2026-12-06T21:02:00.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2129681590657888542</id>
     <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2129347953827668189" rel="alternate" />
-    <published>2026-12-05T22:51:28.000Z</published>
-    <updated>2026-12-05T22:51:28.000Z</updated>
+    <link href="https://x.com/rauchg/status/2129681590657888542" rel="alternate" />
+    <published>2026-12-06T20:57:13.000Z</published>
+    <updated>2026-12-06T20:57:13.000Z</updated>
     <author><name>Guillermo Rauch</name></author>
     <category term="twitter" />
-    <content type="text">The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening!</content>
+    <content type="text">Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp;amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.</content>
   </entry>
   <entry>
-    <id>https://x.com/nikunj/status/2129344905403412983</id>
-    <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2129344905403412983" rel="alternate" />
-    <published>2026-12-05T22:39:21.000Z</published>
-    <updated>2026-12-05T22:39:21.000Z</updated>
-    <author><name>Nikunj Kothari</name></author>
+    <id>https://x.com/garrytan/status/2129650315402289607</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2129650315402289607" rel="alternate" />
+    <published>2026-12-06T18:52:56.000Z</published>
+    <updated>2026-12-06T18:52:56.000Z</updated>
+    <author><name>Garry Tan</name></author>
     <category term="twitter" />
-    <content type="text">Exhibit 34
+    <content type="text">Virtue signal and bad outcomes in college admissions looks like this
 
-https://t.co/OKNDj2lrak https://t.co/2EmMthJQuO</content>
+Reform the University of California system https://t.co/lxGY5tQG9Y</content>
   </entry>
   <entry>
-    <id>https://x.com/steipete/status/2129344796506657146</id>
-    <title>Peter Steinberger (@steipete)</title>
-    <link href="https://x.com/steipete/status/2129344796506657146" rel="alternate" />
-    <published>2026-12-05T22:38:55.000Z</published>
-    <updated>2026-12-05T22:38:55.000Z</updated>
-    <author><name>Peter Steinberger</name></author>
+    <id>https://x.com/garrytan/status/2129646148705276412</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2129646148705276412" rel="alternate" />
+    <published>2026-12-06T18:36:23.000Z</published>
+    <updated>2026-12-06T18:36:23.000Z</updated>
+    <author><name>Garry Tan</name></author>
     <category term="twitter" />
-    <content type="text">bitter lesson strikes again. Latest gen models don’t need my clis anymore, they just crack open sqlite without issues. https://t.co/loPxgArtJ6</content>
+    <content type="text">Take the red pill https://t.co/I7PnIBqmaj</content>
   </entry>
   <entry>
-    <id>https://x.com/mattturck/status/2129334177736904812</id>
+    <id>https://x.com/sama/status/2129644484980085159</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2129644484980085159" rel="alternate" />
+    <published>2026-12-06T18:29:46.000Z</published>
+    <updated>2026-12-06T18:29:46.000Z</updated>
+    <author><name>Sam Altman</name></author>
+    <category term="twitter" />
+    <content type="text">If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2129643931940147708</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2129643931940147708" rel="alternate" />
+    <published>2026-12-06T18:27:34.000Z</published>
+    <updated>2026-12-06T18:27:34.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">Contrary to what you&apos;d think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/mattturck/status/2129641116244775281</id>
     <title>Matt Turck (@mattturck)</title>
-    <link href="https://x.com/mattturck/status/2129334177736904812" rel="alternate" />
-    <published>2026-12-05T21:56:43.000Z</published>
-    <updated>2026-12-05T21:56:43.000Z</updated>
+    <link href="https://x.com/mattturck/status/2129641116244775281" rel="alternate" />
+    <published>2026-12-06T18:16:23.000Z</published>
+    <updated>2026-12-06T18:16:23.000Z</updated>
     <author><name>Matt Turck</name></author>
     <category term="twitter" />
-    <content type="text">American AI, Chinese Roots? Who is distilling whom - @natolambert https://t.co/pZwAbPhosc https://t.co/ToeZuYPRcB</content>
+    <content type="text">Non-AI founder at a VC event  https://t.co/5F7mAhWfOf</content>
   </entry>
   <entry>
-    <id>https://x.com/steipete/status/2129332031926800569</id>
-    <title>Peter Steinberger (@steipete)</title>
-    <link href="https://x.com/steipete/status/2129332031926800569" rel="alternate" />
-    <published>2026-12-05T21:48:12.000Z</published>
-    <updated>2026-12-05T21:48:12.000Z</updated>
-    <author><name>Peter Steinberger</name></author>
-    <category term="twitter" />
-    <content type="text">/r/dot/claw,grokbot or whatever you use these days.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/steipete/status/2129331569391550546</id>
-    <title>Peter Steinberger (@steipete)</title>
-    <link href="https://x.com/steipete/status/2129331569391550546" rel="alternate" />
-    <published>2026-12-05T21:46:21.000Z</published>
-    <updated>2026-12-05T21:46:21.000Z</updated>
-    <author><name>Peter Steinberger</name></author>
-    <category term="twitter" />
-    <content type="text">You can share your location to your dot via iMessage. 
-
-Combine this with https://t.co/fz4chu9IHW and my dot now plays dj anytime I go to the gym.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2129317661616337322</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2129317661616337322" rel="alternate" />
-    <published>2026-12-05T20:51:05.000Z</published>
-    <updated>2026-12-05T20:51:05.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">The little dot that could: https://t.co/7HH3cayq3f</content>
-  </entry>
-  <entry>
-    <id>https://x.com/nikunj/status/2129290781945213287</id>
+    <id>https://x.com/nikunj/status/2129637345133732263</id>
     <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2129290781945213287" rel="alternate" />
-    <published>2026-12-05T19:04:17.000Z</published>
-    <updated>2026-12-05T19:04:17.000Z</updated>
+    <link href="https://x.com/nikunj/status/2129637345133732263" rel="alternate" />
+    <published>2026-12-06T18:01:24.000Z</published>
+    <updated>2026-12-06T18:01:24.000Z</updated>
     <author><name>Nikunj Kothari</name></author>
     <category term="twitter" />
-    <content type="text">If you like basketball, slides, swings and airplanes (wait till the end), no better park than Cuernavaca Park in Burlingame https://t.co/gQF9e5vAwq</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2129287327281508447</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2129287327281508447" rel="alternate" />
-    <published>2026-12-05T18:50:33.000Z</published>
-    <updated>2026-12-05T18:50:33.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">This is an interesting phenomenon: https://t.co/yKbrVCZbX3</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2129286759980941733</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2129286759980941733" rel="alternate" />
-    <published>2026-12-05T18:48:18.000Z</published>
-    <updated>2026-12-05T18:48:18.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">Very much appreciate this from Anthropic! https://t.co/qN8lEzNz2E</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2129282978430001171</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129282978430001171" rel="alternate" />
-    <published>2026-12-05T18:33:16.000Z</published>
-    <updated>2026-12-05T18:33:16.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">Common sense steps that the US should take in the short term:
+    <content type="text">The greatest antidote to ANY psychosis is to build.. every day, consistently. 
 
-1. Introduce more severe consequences for repeat offenders. Criminals (including minors) who have committed violent crime should NOT be released after a short period of time and should be closely monitored even after they&apos;re released. 
+Talking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:
 
-2. Install cameras in high crime areas. Say what you want about China but they have cameras everywhere and as a result violent crime is very low. I feel safer walking in cities there at night with my family than in any major city in the US.
+&gt; new model comes out with insane benchmarks
 
-There are probably longer-term solutions to improve the family environment that these criminals are growing up in. Someone more informed than me can talk about that.
+&gt; you think it’s so over
 
-Donate to Jacky&apos;s family here: https://t.co/D3soPXGqzR</content>
+&gt; you build using the model and realize “well there are so many shapes it can’t do yet”*
+
+&gt; you carry on and keep selling to your audience (developers, company etc)
+
+&gt; they continue to need more help and you continue to print. 
+
+&gt; rinse and repeat
+
+* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.</content>
   </entry>
   <entry>
-    <id>https://x.com/mattturck/status/2129257899452948713</id>
-    <title>Matt Turck (@mattturck)</title>
-    <link href="https://x.com/mattturck/status/2129257899452948713" rel="alternate" />
-    <published>2026-12-05T16:53:37.000Z</published>
-    <updated>2026-12-05T16:53:37.000Z</updated>
-    <author><name>Matt Turck</name></author>
+    <id>https://x.com/zarazhangrui/status/2129636669037199598</id>
+    <title>Zara Zhang (@zarazhangrui)</title>
+    <link href="https://x.com/zarazhangrui/status/2129636669037199598" rel="alternate" />
+    <published>2026-12-06T17:58:43.000Z</published>
+    <updated>2026-12-06T17:58:43.000Z</updated>
+    <author><name>Zara Zhang</name></author>
     <category term="twitter" />
-    <content type="text">Turns out “irrelevant” France actually produces incredible missiles https://t.co/QthzHzxr8o</content>
-  </entry>
-  <entry>
-    <id>https://x.com/AmandaAskell/status/2129255966562722047</id>
-    <title>Amanda Askell (@AmandaAskell)</title>
-    <link href="https://x.com/AmandaAskell/status/2129255966562722047" rel="alternate" />
-    <published>2026-12-05T16:45:56.000Z</published>
-    <updated>2026-12-05T16:45:56.000Z</updated>
-    <author><name>Amanda Askell</name></author>
-    <category term="twitter" />
-    <content type="text">I&apos;ve been heads down for a bit, what did I miss?</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2129229507030831527</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129229507030831527" rel="alternate" />
-    <published>2026-12-05T15:00:48.000Z</published>
-    <updated>2026-12-05T15:00:48.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">Please donate to Jacky&apos;s family here. 
+    <content type="text">When it comes to video, personally I don&apos;t need AI to do the &quot;generation&quot;; it looks fake. I just need it to do &quot;enhancement&quot;: just make my hair look good on bad hair days; make my lighting &amp; background look good even when I don&apos;t have a professional environment
 
-The man was working 11 hour shifts trying to make some money for his 11-year old son and 75-year old mother before being murdered: https://t.co/XLg2PADiYQ</content>
+And no I don&apos;t want an avatar, I still want to be me</content>
   </entry>
   <entry>
-    <id>https://x.com/adityaag/status/2129159307354931521</id>
-    <title>Aditya Agarwal (@adityaag)</title>
-    <link href="https://x.com/adityaag/status/2129159307354931521" rel="alternate" />
-    <published>2026-12-05T10:21:51.000Z</published>
-    <updated>2026-12-05T10:21:51.000Z</updated>
-    <author><name>Aditya Agarwal</name></author>
+    <id>https://x.com/swyx/status/2129546502762860847</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2129546502762860847" rel="alternate" />
+    <published>2026-12-06T12:00:25.000Z</published>
+    <updated>2026-12-06T12:00:25.000Z</updated>
+    <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">Ok so why is it that food on Indian airlines (Indigo) is so much better than US airlines? 
-
-It is fresher, more flavorful and feels like a better fit for in-the-air food.
-
-The quality difference is huge!</content>
+    <content type="text">￼
+aussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2129102952338260449</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129102952338260449" rel="alternate" />
-    <published>2026-12-05T06:37:55.000Z</published>
-    <updated>2026-12-05T06:37:55.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">Hope his attackers rot in jail https://t.co/1anBTHMX4y</content>
-  </entry>
-  <entry>
-    <id>https://www.youtube.com/watch?v=8EVMh017XPk</id>
-    <title>AI &amp; I by Every: Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried</title>
-    <link href="https://www.youtube.com/watch?v=8EVMh017XPk" rel="alternate" />
-    <published>2026-12-04T18:53:36.000Z</published>
-    <updated>2026-12-04T18:53:36.000Z</updated>
-    <author><name>AI &amp; I by Every</name></author>
+    <id>https://www.youtube.com/watch?v=w-qJVSKI0zk</id>
+    <title>Latent Space: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</title>
+    <link href="https://www.youtube.com/watch?v=w-qJVSKI0zk" rel="alternate" />
+    <published>2026-12-06T05:37:01.000Z</published>
+    <updated>2026-12-06T05:37:01.000Z</updated>
+    <author><name>Latent Space</name></author>
     <category term="podcast" />
-    <content type="text">Now there&apos;s new things we have to think about, which is like the product still has to be an idea.
+    <content type="text">Everyone was focusing on RL basically. And I&apos;m seeing actually a big comeback on the pre-training side. Agents can really write great kernels. That was not the case last year. It, it has nothing to do with four at all.
 
-It still has to have a vision.
+Um, like they completely changed the architecture. So I remember people were calling this like you should call this V- DCV5. Hi, we&apos;re in the remote studio with the Alphacive team. Welcome back, guys. How you doing?
 
-It still has to have edges.
-
-It still has to be a complete idea.
-
-And now that everyone can throw things in the mix, it&apos;s very easy for things to sprawl.
-
-And you almost get suburban sprawl in your product.
-
-And you got to be careful of that too.
-
-So that&apos;s a new thing we have to keep an eye out for.
-
-But it&apos;s a good problem to have.
-
-Basecamp is one of the most wide...</content>
+Good. Thanks for having us. Um, can everyone say hi and maybe l...</content>
   </entry>
 </feed>
