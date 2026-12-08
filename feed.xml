@@ -5,289 +5,346 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-12-07T06:39:35.422Z</updated>
+  <updated>2026-12-08T06:29:59.057Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/swyx/status/2129799456371687777</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2129799456371687777" rel="alternate" />
-    <published>2026-12-07T04:45:34.000Z</published>
-    <updated>2026-12-07T04:45:34.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">chinese
-
-https://t.co/r2jZUyKf6X</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2129785122526519305</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129785122526519305" rel="alternate" />
-    <published>2026-12-07T03:48:37.000Z</published>
-    <updated>2026-12-07T03:48:37.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">I have seen alot of politicians post about Jacky along the lines of &quot;my heart goes out to...&quot; and &quot;my thoughts and prayers are with...&quot; 
-
-I have not seen a single one list what specific policies they&apos;re actually going to fight for to make sure this doesn&apos;t happen again and to make NYC&apos;s subways safe.
-
-It&apos;s hard not to be disillusioned by all this.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2129777539749122390</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2129777539749122390" rel="alternate" />
-    <published>2026-12-07T03:18:29.000Z</published>
-    <updated>2026-12-07T03:18:29.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">Self-Improving Software https://t.co/7Q0BA4RjOU</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2129772254515143085</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2129772254515143085" rel="alternate" />
-    <published>2026-12-07T02:57:29.000Z</published>
-    <updated>2026-12-07T02:57:29.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">Respect to the Anything team for what they built and thank you for entrusting us with your users.
-
-To the Anything community: welcome to Replit! We’re excited to have you and look forward to helping you continue building 🚀 https://t.co/QjYE2tYSUa</content>
-  </entry>
-  <entry>
-    <id>https://x.com/levie/status/2129770794431746428</id>
+    <id>https://x.com/levie/status/2130181274728046692</id>
     <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2129770794431746428" rel="alternate" />
-    <published>2026-12-07T02:51:41.000Z</published>
-    <updated>2026-12-07T02:51:41.000Z</updated>
+    <link href="https://x.com/levie/status/2130181274728046692" rel="alternate" />
+    <published>2026-12-08T06:02:47.000Z</published>
+    <updated>2026-12-08T06:02:47.000Z</updated>
     <author><name>Aaron Levie</name></author>
     <category term="twitter" />
-    <content type="text">Such a huge opportunity in the implementation layer of AI right now. 
+    <content type="text">Context is everything for agents, and will entirely determine whether companies can actually get real leverage from AI or not. If people need access to right data to be productive, agents need it 100X more.
 
-Almost every single enterprise out there will need support in implementing AI agents, rearchitecting their workflows to get the full value from them, and inevitably keeping up with the constantly progressing updates that keep coming. 
+Knowledge management has been one of the most thankless categories of enterprise work for basically the entire history of IT. Now, suddenly it may become one of the most important. 
 
-Most organizations are still stuck in thinking about AI as a tool you chat with, instead of a system that helps automate work for you. The difference in how you implement these two approaches is massive. One is about end users self adopting the tech to improve their personal productivity, the other is about reimagining the underlying business outcome.
+In most enterprises these projects and programs fail because information becomes stale and out of date. The upside was quite limited because at best you may save employees an hour a day when they’re searching for information they need. Lots of maintenance work, limited upside.
 
-Few companies are filled with talent that can drive the fusion of technology and process. It’s a rare skill, and even if you have it, often your view of the tech is what’s out of date and falls behind. Tons of opportunity for the FDEs and firms that can actually help enterprises rewire their organizations to the full benefit of AI. And it’s not a one time thing. 
+Now, enter Agents. Agents are the first time we have information that can be read and processed at machine speed. And at essentially infinite scale. This means the leverage on accessing the right information goes up dramatically, and the disasters with working with the wrong information are proportionally bad.
 
-One of the challenges with the rate of AI progress is that you have to regularly go back and try the thing that didn’t work before to see if it now works, and you have to constantly re-implement the thing that was working to get far more output from it. 
+That context lives inside our enterprise information, and the way companies organize, govern, and connect it between people and agents will all but determine how fast they can go with AI. 
 
-In every other form of technology the updates are relatively slow and far more linear in most cases making it much easier to keep track of. This is hard enough for individuals to keep up, and often even harder for large enterprises. This is why there’s so much opportunity.</content>
+This is a huge problem to solve in businesses of all sizes. Tons of opportunity for anyone that can build this out for enterprises today. None of it comes organically - it requires real discipline and effort, but the output gains become enormous.</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2129742732054921540</id>
+    <id>https://x.com/swyx/status/2130162035245937082</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2130162035245937082" rel="alternate" />
+    <published>2026-12-08T04:46:20.000Z</published>
+    <updated>2026-12-08T04:46:20.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">basically how @ScottWu46 recruits avengers https://t.co/oK5HoxmRsz https://t.co/ftuhrxJnct</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2130156093502579165</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2130156093502579165" rel="alternate" />
+    <published>2026-12-08T04:22:43.000Z</published>
+    <updated>2026-12-08T04:22:43.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">It’s great they’re paying engineers with Repetitive Stress Injury (RSI) well https://t.co/pN8msfOX1K</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2130149628951793938</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2130149628951793938" rel="alternate" />
+    <published>2026-12-08T03:57:02.000Z</published>
+    <updated>2026-12-08T03:57:02.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it
+
+last updated chart from @petergostev 
+
+meanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May. https://t.co/LtwFo5tysl https://t.co/F9RFec8og9</content>
+  </entry>
+  <entry>
+    <id>https://x.com/joshwoodward/status/2130138895178506438</id>
+    <title>Josh Woodward (@joshwoodward)</title>
+    <link href="https://x.com/joshwoodward/status/2130138895178506438" rel="alternate" />
+    <published>2026-12-08T03:14:23.000Z</published>
+    <updated>2026-12-08T03:14:23.000Z</updated>
+    <author><name>Josh Woodward</name></author>
+    <category term="twitter" />
+    <content type="text">Most creative tools force you to start from zero. With Pillowfort by @GoogleLabs, you create from zero or can grab a fun example, hit Remix, and spin it into something new. Remix is popular for memes, videos, and games today, but we think it&apos;ll spread to a whole lot more over time!</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2130134221817802837</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2130134221817802837" rel="alternate" />
+    <published>2026-12-08T02:55:49.000Z</published>
+    <updated>2026-12-08T02:55:49.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">Inside AI, there are two wolves..
+
+People who&apos;ve spent their entire lives dedicated to a craft, suddenly feeling powerless. Imagine all the people who wrote code for five to ten years waking up to the possibility that they never have to write code again. Writing code by hand is not important anymore. It&apos;s more about the abstractions above it. A lot of my friends who have been coding are feeling that loss of &quot;I don&apos;t even want to code anymore.&quot; 
+
+Same for the people who have been working on a math problem for 5 to 10 years, as experiment after experiment, like Navier-Stokes or the Riemann hypothesis, falls, done with AI. I have definitely seen a lot of FUD with mathematicians. As someone who&apos;s not in either of those fields, I have so much deep empathy for this. I&apos;m by no means saying it&apos;s done. But you can feel a bit of apathy from them, like oh shit, what was I doing my entire life honing this craft? And it’s completely justified. 
+
+And then there&apos;s the other side, where people are suddenly so free. Think about the average consumer or a product person like me. The people I end up talking to are more on that bright side, people with agency who are suddenly unshackled. Someone who has strong distribution or sales is finally able to build the product of their dreams. 
+
+The surgeon who was shackled with software has now built their own software to run things end to end. A friend&apos;s grandma, who discovered this just by chatting through Muse, can now set up a shop and build tools to teach. Those people are on cloud nine. They don&apos;t have to be limited to their knowledge of doing things. Just them and AI, with a lot of persistence and agency and asking deep, curious questions, are going to achieve something that was not even possible for me to think about in my lifetime. Their greatest barrier is just time and agency.
+
+It&apos;s crazy that this is the bifurcated world we live in, where people are having either an existential crisis or bliss, with a huge valley in the middle. I don&apos;t think anybody wins per se. The abstraction levels will keep getting higher as recursive self-improvement from these models increases, and we need to be open to the mindset that the future is about continuing to be more ambitious, and it&apos;s us AND AI.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2130132842059534504</id>
     <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129742732054921540" rel="alternate" />
-    <published>2026-12-07T01:00:10.000Z</published>
-    <updated>2026-12-07T01:00:10.000Z</updated>
+    <link href="https://x.com/petergyang/status/2130132842059534504" rel="alternate" />
+    <published>2026-12-08T02:50:20.000Z</published>
+    <updated>2026-12-08T02:50:20.000Z</updated>
     <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">I asked @jsnnsa at @spawn: &quot;Are you worried about the ROI of spending $3M / month on tokens?&quot;
+    <content type="text">Still can&apos;t believe a f&apos;ing 12-year-old jumped in the air and stomped on the head and neck of Jacky while he was already down. Honestly am still angry about this.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/garrytan/status/2130125584378528197</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2130125584378528197" rel="alternate" />
+    <published>2026-12-08T02:21:29.000Z</published>
+    <updated>2026-12-08T02:21:29.000Z</updated>
+    <author><name>Garry Tan</name></author>
+    <category term="twitter" />
+    <content type="text">AI means if you can talk, you can build
 
-His answer:
+https://t.co/me2vJrhTih https://t.co/jzFf5nuE4R</content>
+  </entry>
+  <entry>
+    <id>https://x.com/adityaag/status/2130122426575204644</id>
+    <title>Aditya Agarwal (@adityaag)</title>
+    <link href="https://x.com/adityaag/status/2130122426575204644" rel="alternate" />
+    <published>2026-12-08T02:08:56.000Z</published>
+    <updated>2026-12-08T02:08:56.000Z</updated>
+    <author><name>Aditya Agarwal</name></author>
+    <category term="twitter" />
+    <content type="text">Give this kid a Fields Medal already. https://t.co/M46eA2mO7x</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2130105107627102466</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2130105107627102466" rel="alternate" />
+    <published>2026-12-08T01:00:07.000Z</published>
+    <updated>2026-12-08T01:00:07.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">&quot;We will never hire a thousand people.&quot;
 
-We track the ROI of every token very carefully, in a way you couldn&apos;t do with human labor. We know where every token was spent and whether it was regrettable or worth it.
+From @jsnnsa at @spawn:
 
-But we&apos;re actually more worried about the opportunity cost of not spending enough [on tokens].
+&quot;This is mostly because agents can now do about a thousand people&apos;s worth of work.
 
-If we got conservative and spent only a little on tokens, maybe we aren&apos;t able to do iOS as fast. Or maybe the first big superhuman AI game isn&apos;t built on Spawn.
+In 2024, when I started Spawn, I tweeted something like, I think it&apos;s possible to build a company that IPOs with less than 20 people.
 
-So our main goal is to figure out how many dollars of tokens we can deploy productively.&quot;
+This view hasn&apos;t changed. If anything, I think it&apos;s fewer people.&quot;
 
 📌 Watch our full episode here: https://t.co/DQer8P4J21</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2129739138832408954</id>
+    <id>https://x.com/petergyang/status/2130101382900510794</id>
     <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2129739138832408954" rel="alternate" />
-    <published>2026-12-07T00:45:53.000Z</published>
-    <updated>2026-12-07T00:45:53.000Z</updated>
+    <link href="https://x.com/petergyang/status/2130101382900510794" rel="alternate" />
+    <published>2026-12-08T00:45:19.000Z</published>
+    <updated>2026-12-08T00:45:19.000Z</updated>
     <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">This level and the bank level in GTA 6 are some of the best I ever played in all my years of gaming. Just insane.
-
-Also getting Michael Jai White to voice the character is genius. https://t.co/LiGzzMkSKO</content>
+    <content type="text">@ahuja_karan @grok what are the top 5 questions people want to know</content>
   </entry>
   <entry>
-    <id>https://x.com/nikunj/status/2129725398141542786</id>
-    <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2129725398141542786" rel="alternate" />
-    <published>2026-12-06T23:51:17.000Z</published>
-    <updated>2026-12-06T23:51:17.000Z</updated>
-    <author><name>Nikunj Kothari</name></author>
-    <category term="twitter" />
-    <content type="text">I unfortunately don’t have time to help everyone with their pitches, and heard the fundraising experts charge an arm and leg, so decided to put Neon, Astra and Fable to work..
-
-(Re) introducing Nock. Drop your deck or memo, get human-like feedback, fully local to your setup.
-
-Had so much fun grading a LOT of outputs over the last two weeks and having each model continuously neg each other. 
-
-It’s not perfect by any means but early feedback is positive from the six founders that I sent this to. 
-
-Try it and roast / give feedback! 
-
-https://t.co/MKLOY13b5Q</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2129719320594812968</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2129719320594812968" rel="alternate" />
-    <published>2026-12-06T23:27:08.000Z</published>
-    <updated>2026-12-06T23:27:08.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">🆕 The Case for AI Systems Engineering
-
-https://t.co/aNzQH4acgK
-
-&quot;Software is solved&quot;
-&quot;Taste is the bottleneck&quot;
-&quot;Ambition is the bottleneck&quot;
-&quot;Try my skill, it changes everything&quot;
-&quot;Introducing NewModel, our most powerful model yet&quot;
-
-Cool... but fundamentally unserious!
-
-AI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. 
-
-new talk livestreaming now at @aiDotEngineer Sydney! https://t.co/TrYdeQnB96
-
-thanks for having me!</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2129682794674827401</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2129682794674827401" rel="alternate" />
-    <published>2026-12-06T21:02:00.000Z</published>
-    <updated>2026-12-06T21:02:00.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">It’s been really cool to randomly see people in NYC on @infinitemachine bikes! https://t.co/OqI3ZWlV6s</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2129681590657888542</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2129681590657888542" rel="alternate" />
-    <published>2026-12-06T20:57:13.000Z</published>
-    <updated>2026-12-06T20:57:13.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Local vs remote agents is a false dichotomy. Everywhere agents. 𝚟𝚎𝚛𝚌𝚎𝚕 𝚋𝚘𝚊𝚛𝚍 helps agents coordinate work across local, cloud and hybrid. Harness &amp;amp; model agnostic, BYO subscriptions, what-have-you. There will never be *one* agent, model, or factory. Ride the wave.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2129650315402289607</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2129650315402289607" rel="alternate" />
-    <published>2026-12-06T18:52:56.000Z</published>
-    <updated>2026-12-06T18:52:56.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Virtue signal and bad outcomes in college admissions looks like this
-
-Reform the University of California system https://t.co/lxGY5tQG9Y</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2129646148705276412</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2129646148705276412" rel="alternate" />
-    <published>2026-12-06T18:36:23.000Z</published>
-    <updated>2026-12-06T18:36:23.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Take the red pill https://t.co/I7PnIBqmaj</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2129644484980085159</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2129644484980085159" rel="alternate" />
-    <published>2026-12-06T18:29:46.000Z</published>
-    <updated>2026-12-06T18:29:46.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2129643931940147708</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2129643931940147708" rel="alternate" />
-    <published>2026-12-06T18:27:34.000Z</published>
-    <updated>2026-12-06T18:27:34.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Contrary to what you&apos;d think, the proliferation of superintelligent agents will create overwhelming abundance and free up our time. As work becomes more async, we can go back to having large families, being pro-life, and spending time with loved ones, as God willed.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/mattturck/status/2129641116244775281</id>
-    <title>Matt Turck (@mattturck)</title>
-    <link href="https://x.com/mattturck/status/2129641116244775281" rel="alternate" />
-    <published>2026-12-06T18:16:23.000Z</published>
-    <updated>2026-12-06T18:16:23.000Z</updated>
-    <author><name>Matt Turck</name></author>
-    <category term="twitter" />
-    <content type="text">Non-AI founder at a VC event  https://t.co/5F7mAhWfOf</content>
-  </entry>
-  <entry>
-    <id>https://x.com/nikunj/status/2129637345133732263</id>
-    <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2129637345133732263" rel="alternate" />
-    <published>2026-12-06T18:01:24.000Z</published>
-    <updated>2026-12-06T18:01:24.000Z</updated>
-    <author><name>Nikunj Kothari</name></author>
-    <category term="twitter" />
-    <content type="text">The greatest antidote to ANY psychosis is to build.. every day, consistently. 
-
-Talking to builders, they feel a lot of anxiety and uncertainty, but then the best ones have gotten used to the following cycle:
-
-&gt; new model comes out with insane benchmarks
-
-&gt; you think it’s so over
-
-&gt; you build using the model and realize “well there are so many shapes it can’t do yet”*
-
-&gt; you carry on and keep selling to your audience (developers, company etc)
-
-&gt; they continue to need more help and you continue to print. 
-
-&gt; rinse and repeat
-
-* the only caveat here is your ambition needs to continue to be high and you’re constantly staying ahead of the models. this is what’s different about this era that every 3-6 months you’re reassessing your ambition and roadmap. it’s uncomfortable for a LOT of people.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/zarazhangrui/status/2129636669037199598</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2129636669037199598" rel="alternate" />
-    <published>2026-12-06T17:58:43.000Z</published>
-    <updated>2026-12-06T17:58:43.000Z</updated>
-    <author><name>Zara Zhang</name></author>
-    <category term="twitter" />
-    <content type="text">When it comes to video, personally I don&apos;t need AI to do the &quot;generation&quot;; it looks fake. I just need it to do &quot;enhancement&quot;: just make my hair look good on bad hair days; make my lighting &amp; background look good even when I don&apos;t have a professional environment
-
-And no I don&apos;t want an avatar, I still want to be me</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2129546502762860847</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2129546502762860847" rel="alternate" />
-    <published>2026-12-06T12:00:25.000Z</published>
-    <updated>2026-12-06T12:00:25.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">￼
-aussie mcdonalds wifi does not disappoint https://t.co/nxqmnsyTVp</content>
-  </entry>
-  <entry>
-    <id>https://www.youtube.com/watch?v=w-qJVSKI0zk</id>
-    <title>Latent Space: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026</title>
-    <link href="https://www.youtube.com/watch?v=w-qJVSKI0zk" rel="alternate" />
-    <published>2026-12-06T05:37:01.000Z</published>
-    <updated>2026-12-06T05:37:01.000Z</updated>
+    <id>https://www.youtube.com/watch?v=Ra9R_egIXLQ</id>
+    <title>Latent Space: 🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs</title>
+    <link href="https://www.youtube.com/watch?v=Ra9R_egIXLQ" rel="alternate" />
+    <published>2026-12-07T22:44:03.000Z</published>
+    <updated>2026-12-07T22:44:03.000Z</updated>
     <author><name>Latent Space</name></author>
     <category term="podcast" />
-    <content type="text">Everyone was focusing on RL basically. And I&apos;m seeing actually a big comeback on the pre-training side. Agents can really write great kernels. That was not the case last year. It, it has nothing to do with four at all.
+    <content type="text">Maybe last year, the kind of like dominant approach to training a robot, uh, to replicate or learn a task from demonstration was, uh, a teleoperation.
 
-Um, like they completely changed the architecture. So I remember people were calling this like you should call this V- DCV5. Hi, we&apos;re in the remote studio with the Alphacive team. Welcome back, guys. How you doing?
+You had a lot of companies raising a lot of money to create a sort of like teleoperation farms, where you have people with like joysticks or controllers, right?
 
-Good. Thanks for having us. Um, can everyone say hi and maybe l...</content>
+That then teleoperate a robot next to them to manipulate an object. First of all, it&apos;s incredibly expensive. You might argue it&apos;s gonna be hard to, to get internet scale data with someth...</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2130027441737568402</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2130027441737568402" rel="alternate" />
+    <published>2026-12-07T19:51:30.000Z</published>
+    <updated>2026-12-07T19:51:30.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">@pangram my keynote is about 20 mins in to the livestream https://t.co/Y0rIGYoml7</content>
+  </entry>
+  <entry>
+    <id>https://x.com/joshwoodward/status/2130022205451026576</id>
+    <title>Josh Woodward (@joshwoodward)</title>
+    <link href="https://x.com/joshwoodward/status/2130022205451026576" rel="alternate" />
+    <published>2026-12-07T19:30:42.000Z</published>
+    <updated>2026-12-07T19:30:42.000Z</updated>
+    <author><name>Josh Woodward</name></author>
+    <category term="twitter" />
+    <content type="text">Most small businesses already have the photos and phone clips. Editing is the bottleneck. Pomelli in @GoogleLabs now turns them into vertical promo videos, highlight reels, and looping clips in your brand&apos;s colors and fonts. Enjoy! https://t.co/1C91QUuvBJ</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2130021644710396273</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2130021644710396273" rel="alternate" />
+    <published>2026-12-07T19:28:28.000Z</published>
+    <updated>2026-12-07T19:28:28.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">Enterprise Vibe Coding with Replit is #1 business best seller in one of Japan’s largest bookstores. https://t.co/oadL8NUJku</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2130009338416951585</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2130009338416951585" rel="alternate" />
+    <published>2026-12-07T18:39:34.000Z</published>
+    <updated>2026-12-07T18:39:34.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">I was going to post a “request for startups” for agents that build autonomous companies. 
+
+But they’re already here. The future is happening so fast 😊 https://t.co/qyhxCJI7zt</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2130002505111400901</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2130002505111400901" rel="alternate" />
+    <published>2026-12-07T18:12:25.000Z</published>
+    <updated>2026-12-07T18:12:25.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">Vercel Sandbox can now stream VTA6 at 120fps https://t.co/ynR5fqnFaC</content>
+  </entry>
+  <entry>
+    <id>https://x.com/GoogleLabs/status/2129999575306187070</id>
+    <title>Google Labs (@GoogleLabs)</title>
+    <link href="https://x.com/GoogleLabs/status/2129999575306187070" rel="alternate" />
+    <published>2026-12-07T18:00:46.000Z</published>
+    <updated>2026-12-07T18:00:46.000Z</updated>
+    <author><name>Google Labs</name></author>
+    <category term="twitter" />
+    <content type="text">Turn your camera roll into promotional videos for your business 🤯
+
+Starting today, Pomelli is adding THREE new video formats:
+
+—Multi-scene promo videos
+—Highlight reels
+—Hands-on product demos
+
+Try it today: https://t.co/ocuo0qRaKy https://t.co/0HcFZ1YgjL</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thenanyu/status/2129986998673068457</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2129986998673068457" rel="alternate" />
+    <published>2026-12-07T17:10:48.000Z</published>
+    <updated>2026-12-07T17:10:48.000Z</updated>
+    <author><name>Nan Yu</name></author>
+    <category term="twitter" />
+    <content type="text">there&apos;s a lot of alpha in muting things that pyo https://t.co/Sw3FDxkvwE</content>
+  </entry>
+  <entry>
+    <id>https://x.com/joshwoodward/status/2129985085416042684</id>
+    <title>Josh Woodward (@joshwoodward)</title>
+    <link href="https://x.com/joshwoodward/status/2129985085416042684" rel="alternate" />
+    <published>2026-12-07T17:03:12.000Z</published>
+    <updated>2026-12-07T17:03:12.000Z</updated>
+    <author><name>Josh Woodward</name></author>
+    <category term="twitter" />
+    <content type="text">Neon has unlocked a new era of coding, and Easter eggs. Fun awaits! :)</content>
+  </entry>
+  <entry>
+    <id>https://x.com/ryolu_/status/2129983303457579247</id>
+    <title>Ryo Lu (@ryolu_)</title>
+    <link href="https://x.com/ryolu_/status/2129983303457579247" rel="alternate" />
+    <published>2026-12-07T16:56:07.000Z</published>
+    <updated>2026-12-07T16:56:07.000Z</updated>
+    <author><name>Ryo Lu</name></author>
+    <category term="twitter" />
+    <content type="text">works on iPhone, iPad, iPhone Duo
+get it here:
+
+https://t.co/ylBy8Ms5gX</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2129983256737259716</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2129983256737259716" rel="alternate" />
+    <published>2026-12-07T16:55:56.000Z</published>
+    <updated>2026-12-07T16:55:56.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">Every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined https://t.co/qFbMHIFqph</content>
+  </entry>
+  <entry>
+    <id>https://x.com/ryolu_/status/2129983077518922230</id>
+    <title>Ryo Lu (@ryolu_)</title>
+    <link href="https://x.com/ryolu_/status/2129983077518922230" rel="alternate" />
+    <published>2026-12-07T16:55:13.000Z</published>
+    <updated>2026-12-07T16:55:13.000Z</updated>
+    <author><name>Ryo Lu</name></author>
+    <category term="twitter" />
+    <content type="text">how about high density UI… 
+on a phone?
+
+ryOS now available on the App Store https://t.co/I619V7jNOe https://t.co/87v5Ekzyjo</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2129955003079250084</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2129955003079250084" rel="alternate" />
+    <published>2026-12-07T15:03:40.000Z</published>
+    <updated>2026-12-07T15:03:40.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">In 1956, the year AI was established as a field, the first major application was an automated theorem prover.
+
+Bertrand Russell, who had spent a decade working on Principia Mathematica, loved it and predicted that “everything in deductive logic can be done by a machine.”
+
+It only took 70 years.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2129951697485328598</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2129951697485328598" rel="alternate" />
+    <published>2026-12-07T14:50:31.000Z</published>
+    <updated>2026-12-07T14:50:31.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">Fastest way to get your phone to panic is to have 
+
+a) two overlapping meetings and 
+
+b) have agents reading that calendar
+
+Muse, Instinct, Wabi, Dots, Poke, Grok Bot all woke up and mass panicked 😅 https://t.co/q13DPx8k5Q</content>
+  </entry>
+  <entry>
+    <id>https://x.com/garrytan/status/2129937329930518559</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2129937329930518559" rel="alternate" />
+    <published>2026-12-07T13:53:26.000Z</published>
+    <updated>2026-12-07T13:53:26.000Z</updated>
+    <author><name>Garry Tan</name></author>
+    <category term="twitter" />
+    <content type="text">AI has real world benefits and we are seeing it in healthcare now 
+
+Just scratching the surface https://t.co/TEif4FERvP</content>
+  </entry>
+  <entry>
+    <id>https://x.com/ryolu_/status/2129929845006303729</id>
+    <title>Ryo Lu (@ryolu_)</title>
+    <link href="https://x.com/ryolu_/status/2129929845006303729" rel="alternate" />
+    <published>2026-12-07T13:23:41.000Z</published>
+    <updated>2026-12-07T13:23:41.000Z</updated>
+    <author><name>Ryo Lu</name></author>
+    <category term="twitter" />
+    <content type="text">went on a Taiwanese podcast where i shared my life story, how hot pot with @ivanhzhao and Grok @bot led me to Taipei, and a choice we face now: use software to replace humans, or unlock a new renaissance
+
+watch on YouTube: https://t.co/zjROql0yTn</content>
   </entry>
 </feed>
