@@ -5,490 +5,373 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-12-12T06:32:30.036Z</updated>
+  <updated>2026-12-13T06:32:37.244Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/thsottiaux/status/2131634402371518654</id>
+    <id>https://x.com/thsottiaux/status/2131982894872789205</id>
     <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2131634402371518654" rel="alternate" />
-    <published>2026-12-12T06:17:00.000Z</published>
-    <updated>2026-12-12T06:17:00.000Z</updated>
+    <link href="https://x.com/thsottiaux/status/2131982894872789205" rel="alternate" />
+    <published>2026-12-13T05:21:47.000Z</published>
+    <updated>2026-12-13T05:21:47.000Z</updated>
     <author><name>Thibault Sottiaux</name></author>
     <category term="twitter" />
-    <content type="text">GPT-6.3 Astra answers well to time-based constraints. 
+    <content type="text">If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.
 
-Try telling it &quot;Quick, I need this in 2 mins&quot; or &quot;You can take 20 mins on this, no problem it&apos;s not urgent and I prefer it to be very polished&quot;.</content>
+I have 500 codes to hand out.</content>
   </entry>
   <entry>
-    <id>https://x.com/swyx/status/2131621015105294557</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2131621015105294557" rel="alternate" />
-    <published>2026-12-12T05:23:48.000Z</published>
-    <updated>2026-12-12T05:23:48.000Z</updated>
-    <author><name>Swyx</name></author>
+    <id>https://x.com/ryolu_/status/2131953317786083708</id>
+    <title>Ryo Lu (@ryolu_)</title>
+    <link href="https://x.com/ryolu_/status/2131953317786083708" rel="alternate" />
+    <published>2026-12-13T03:24:15.000Z</published>
+    <updated>2026-12-13T03:24:15.000Z</updated>
+    <author><name>Ryo Lu</name></author>
     <category term="twitter" />
-    <content type="text">@pangram few more takes, mostly slop
+    <content type="text">was just at 日月潭 (sun moon lake) in taiwan 🇹🇼
 
-- https://t.co/idzmetKLfO
-- https://t.co/gr5TYflTbp
-- https://t.co/Ce8d1Iz8Lk
+made this on my way back with gpt-6.3 astra
 
-slop has always existed, the game is finding the signal</content>
+runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset
+
+https://t.co/8utjl19Zi0 https://t.co/9b7VVi4Og1</content>
   </entry>
   <entry>
-    <id>https://x.com/nikunj/status/2131605451796275568</id>
+    <id>https://x.com/rauchg/status/2131950687844233453</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2131950687844233453" rel="alternate" />
+    <published>2026-12-13T03:13:48.000Z</published>
+    <updated>2026-12-13T03:13:48.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">Generational cloud https://t.co/BmxcK2uuQV</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thenanyu/status/2131950127984291859</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2131950127984291859" rel="alternate" />
+    <published>2026-12-13T03:11:34.000Z</published>
+    <updated>2026-12-13T03:11:34.000Z</updated>
+    <author><name>Nan Yu</name></author>
+    <category term="twitter" />
+    <content type="text">Gotchu
+
+https://t.co/wHuMLommYf https://t.co/e3kmpDaisj https://t.co/H1tz5dU4me</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thsottiaux/status/2131944016975696273</id>
+    <title>Thibault Sottiaux (@thsottiaux)</title>
+    <link href="https://x.com/thsottiaux/status/2131944016975696273" rel="alternate" />
+    <published>2026-12-13T02:47:17.000Z</published>
+    <updated>2026-12-13T02:47:17.000Z</updated>
+    <author><name>Thibault Sottiaux</name></author>
+    <category term="twitter" />
+    <content type="text">Asked Astra to pick 10 things from the thread and make an edit.
+
+&quot;Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don&apos;t make the underlying examples about games or animation, people have seen a lot of it and understand it&apos;s super good at it already.&quot;</content>
+  </entry>
+  <entry>
+    <id>https://x.com/garrytan/status/2131933774892118036</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2131933774892118036" rel="alternate" />
+    <published>2026-12-13T02:06:36.000Z</published>
+    <updated>2026-12-13T02:06:36.000Z</updated>
+    <author><name>Garry Tan</name></author>
+    <category term="twitter" />
+    <content type="text">Using Astra 6.3 to fix every project I am working on simultaneously is way more fun than even a Saturday playing GTA6</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2131925572175433783</id>
     <title>Nikunj Kothari (@nikunj)</title>
-    <link href="https://x.com/nikunj/status/2131605451796275568" rel="alternate" />
-    <published>2026-12-12T04:21:57.000Z</published>
-    <updated>2026-12-12T04:21:57.000Z</updated>
+    <link href="https://x.com/nikunj/status/2131925572175433783" rel="alternate" />
+    <published>2026-12-13T01:34:00.000Z</published>
+    <updated>2026-12-13T01:34:00.000Z</updated>
     <author><name>Nikunj Kothari</name></author>
     <category term="twitter" />
-    <content type="text">I’m excited for 6.3 Astra but @OpenAI what in the model picker is going on here..
+    <content type="text">Every year when we come home, Mom plans a new themed celebration for us..
 
-What’s default vs latest vs 6.3 Astra?
+This year the theme was cars in celebration of my son’s sheer obsession with all types of cars. Previous years has been everything from “ship” captains, rose petals when I landed on my flower themed wedding, princesses/ms rachel for my daughter and countless more. 
 
-Even someone like me that spends 3 hours+ a day on models, I can no longer understand what to use for what 😅 https://t.co/S4lyoRsibN</content>
+Every year we tell them we’ll take a taxi to come home since all international flights typically arrive 1-4 am local time. 
+
+Every year Dad politely demurs and still shows up with the brightest smile even though he has barely slept at night (our flight landed early at 1 am this time). His grandkids, 5 and 2, run to him and can’t wait to tell him all about the flight and how excited they are to be home. And now my mother in law and brother in law also show up to take the kids home. 
+
+And finally when we get home, my grandparents are usually up to welcome us and feed their great grand kids. Age is not their friend but their warmth is boundless. And of course always chiding us for not feeding our kids enough 😅
+
+Not sure what I did to deserve such wonderful elders, but grateful to have them all. It’s never about how much they do but the sheer thoughtfulness of it all. I didn’t realize their value till I had my own kids and frankly still take them for granted. But if this resonates, hug them often and then tell them you love them!</content>
   </entry>
   <entry>
-    <id>https://x.com/levie/status/2131605029044044078</id>
-    <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2131605029044044078" rel="alternate" />
-    <published>2026-12-12T04:20:16.000Z</published>
-    <updated>2026-12-12T04:20:16.000Z</updated>
-    <author><name>Aaron Levie</name></author>
-    <category term="twitter" />
-    <content type="text">As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.
-
-To do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.
-
-The work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.
-
-We’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thsottiaux/status/2131602423676641488</id>
-    <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2131602423676641488" rel="alternate" />
-    <published>2026-12-12T04:09:55.000Z</published>
-    <updated>2026-12-12T04:09:55.000Z</updated>
-    <author><name>Thibault Sottiaux</name></author>
-    <category term="twitter" />
-    <content type="text">Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2131598959835853265</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2131598959835853265" rel="alternate" />
-    <published>2026-12-12T03:56:09.000Z</published>
-    <updated>2026-12-12T03:56:09.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Capy Captains changed the way I even understand how my software factory can work
-
-It is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R</content>
-  </entry>
-  <entry>
-    <id>https://x.com/trq212/status/2131588023511032238</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2131588023511032238" rel="alternate" />
-    <published>2026-12-12T03:12:42.000Z</published>
-    <updated>2026-12-12T03:12:42.000Z</updated>
-    <author><name>Thariq</name></author>
-    <category term="twitter" />
-    <content type="text">you have to start somewhere https://t.co/YCq4EknZi1</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2131582821026369825</id>
+    <id>https://x.com/petergyang/status/2131902599259681186</id>
     <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2131582821026369825" rel="alternate" />
-    <published>2026-12-12T02:52:02.000Z</published>
-    <updated>2026-12-12T02:52:02.000Z</updated>
+    <link href="https://x.com/petergyang/status/2131902599259681186" rel="alternate" />
+    <published>2026-12-13T00:02:43.000Z</published>
+    <updated>2026-12-13T00:02:43.000Z</updated>
     <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. 
-
-I pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.
-
-Here&apos;s a side by side collage. It&apos;s decent but I was expecting better.
-
-Any tips? Am I doing something wrong?</content>
+    <content type="text">Justice for Jacky https://t.co/aM3fboMNF2</content>
   </entry>
   <entry>
-    <id>https://x.com/petergyang/status/2131576138317336586</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2131576138317336586" rel="alternate" />
-    <published>2026-12-12T02:25:28.000Z</published>
-    <updated>2026-12-12T02:25:28.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">I finally made $2M with my virtual gf Lucia and am ready to finish GTA6 tonight. No spoilers please.
-
-Also, I don&apos;t care how good AI is it&apos;s not going to be as good as 5,000+ people spending 10+ years working on every corner of this masterpiece.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2131570395572842785</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2131570395572842785" rel="alternate" />
-    <published>2026-12-12T02:02:39.000Z</published>
-    <updated>2026-12-12T02:02:39.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">check out its wave simulation lol
-
-https://t.co/B9xYkTdpug</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2131569901655429287</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2131569901655429287" rel="alternate" />
-    <published>2026-12-12T02:00:41.000Z</published>
-    <updated>2026-12-12T02:00:41.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">GPT-5.2 launched a year ago today
-
-🫡</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2131563954426290339</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2131563954426290339" rel="alternate" />
-    <published>2026-12-12T01:37:03.000Z</published>
-    <updated>2026-12-12T01:37:03.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">The weird thing is 99% of these generations don&apos;t turn into any real playable games or things that last.
-
-If &quot;OMGZZZ I made GTA 7&quot; was real then why don&apos;t people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?
-
-Or is that too much effort beyond a 20s twitter tech demo?</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2131560563985756662</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2131560563985756662" rel="alternate" />
-    <published>2026-12-12T01:23:35.000Z</published>
-    <updated>2026-12-12T01:23:35.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia &amp;amp; Dalian University.
-
-https://t.co/FhpF4YRGre
-
-Absolutely incredible open research contribution by @AnkaHeChen. Not only did she &quot;solve&quot; (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2131551171441827898</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2131551171441827898" rel="alternate" />
-    <published>2026-12-12T00:46:16.000Z</published>
-    <updated>2026-12-12T00:46:16.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">We’re always working to find our customers the best token at the cheapest price. https://t.co/0rYYBHLyeq</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2131546209353634026</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2131546209353634026" rel="alternate" />
-    <published>2026-12-12T00:26:33.000Z</published>
-    <updated>2026-12-12T00:26:33.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">i love to see this https://t.co/RRkc0cm1sl</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2131536328760393744</id>
+    <id>https://x.com/swyx/status/2131898680370516135</id>
     <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2131536328760393744" rel="alternate" />
-    <published>2026-12-11T23:47:17.000Z</published>
-    <updated>2026-12-11T23:47:17.000Z</updated>
+    <link href="https://x.com/swyx/status/2131898680370516135" rel="alternate" />
+    <published>2026-12-12T23:47:08.000Z</published>
+    <updated>2026-12-12T23:47:08.000Z</updated>
     <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">review drive https://t.co/a3BibEE9iL</content>
+    <content type="text">https://t.co/qiIIhiYB06 https://t.co/p1xkuslcm7</content>
   </entry>
   <entry>
-    <id>https://x.com/amasad/status/2131534965041205721</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2131534965041205721" rel="alternate" />
-    <published>2026-12-11T23:41:52.000Z</published>
-    <updated>2026-12-11T23:41:52.000Z</updated>
-    <author><name>Amjad Masad</name></author>
+    <id>https://x.com/petergyang/status/2131891791440019772</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2131891791440019772" rel="alternate" />
+    <published>2026-12-12T23:19:46.000Z</published>
+    <updated>2026-12-12T23:19:46.000Z</updated>
+    <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2131531718616400305</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2131531718616400305" rel="alternate" />
-    <published>2026-12-11T23:28:58.000Z</published>
-    <updated>2026-12-11T23:28:58.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Protect general purpose technologies against monopoly capture, and every American wins https://t.co/nCHrrqUJmg https://t.co/6bt3y5LF3V</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2131531131057213619</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2131531131057213619" rel="alternate" />
-    <published>2026-12-11T23:26:38.000Z</published>
-    <updated>2026-12-11T23:26:38.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">ghardwarestack is coming :-)</content>
-  </entry>
-  <entry>
-    <id>https://x.com/GoogleLabs/status/2131529602875174973</id>
-    <title>Google Labs (@GoogleLabs)</title>
-    <link href="https://x.com/GoogleLabs/status/2131529602875174973" rel="alternate" />
-    <published>2026-12-11T23:20:33.000Z</published>
-    <updated>2026-12-11T23:20:33.000Z</updated>
-    <author><name>Google Labs</name></author>
-    <category term="twitter" />
-    <content type="text">Did you know that anyone can experience Project Genie live? No subscription or invite required!
+    <content type="text">My review of GTA 6 after beating the game in 70 hours:
 
-Just sign in, drop into a live session, and help steer events in real time alongside others. Ready to host your own? Google AI Ultra subscribers can pick from the livestream apps and go live today.
+1. Jason and Lucia&apos;s banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns).
 
-Try it today: https://t.co/c8aHYNFaFI</content>
-  </entry>
-  <entry>
-    <id>https://x.com/realmadhuguru/status/2131527015643902347</id>
-    <title>Madhu Guru (@realmadhuguru)</title>
-    <link href="https://x.com/realmadhuguru/status/2131527015643902347" rel="alternate" />
-    <published>2026-12-11T23:10:17.000Z</published>
-    <updated>2026-12-11T23:10:17.000Z</updated>
-    <author><name>Madhu Guru</name></author>
-    <category term="twitter" />
-    <content type="text">How to write docs in 2026:
+2. Planning a bank heist is always thrilling. I loved how some prep helped you rob the bank vaults easier (e.g., stashing a car in a nearby garage for a quick change) but I also love how crazy things can get when a robbery goes wrong. For example, I escaped a 4-star wanted level as Lucia by fleeing into the swamp and then almost got eaten by an alligator. Had to wait with almost 0 health for Jason to come save me.
 
-Based:
-Dump your thoughts into AI.
-Kick off multiple parallel agents.
-Give increasingly nitpicky feedback.
-3 days and 50 versions later, give up and write the doc yourself.
-Tell everyone a fleet of agents did the heavy lifting.
+3. The best moments are the final missions of each chapter. A tip is to ask AI for a spoiler-free list of chapters so you can save right before them and replay them. My favorites are the end of chapter 1 for how surprising it is and the end of chapter 3 for the skill it takes to pull off the heist perfectly. These missions are more thrilling than 99% of blockbuster movies.
 
-Cringe:
-Open an empty doc.
-Stare at it.
-Write every word yourself.
-Feel stuck.
-Fight through it.
-Finish in a day.
-Get called a boomer.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2131522834652692482</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2131522834652692482" rel="alternate" />
-    <published>2026-12-11T22:53:40.000Z</published>
-    <updated>2026-12-11T22:53:40.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">our ai tracker is here https://t.co/HTU80myqR0</content>
-  </entry>
-  <entry>
-    <id>https://x.com/trq212/status/2131522629748375631</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2131522629748375631" rel="alternate" />
-    <published>2026-12-11T22:52:51.000Z</published>
-    <updated>2026-12-11T22:52:51.000Z</updated>
-    <author><name>Thariq</name></author>
-    <category term="twitter" />
-    <content type="text">I think millennials and zoomers see nonprofits and NGOs as forms of grifting which is why measuring utility of them is so important, but that is imo more of a measure of decline of these instiutions.
+4. The story isn&apos;t perfect. The main villains could&apos;ve had more presence throughout instead of barely getting any screen time. Chapter 5 also semi-jumps the shark with new characters I couldn&apos;t care less about and outlandish missions. But the ending was poignant and even surprising, maybe because I got the best ending 🙂 Lucia&apos;s voice actress, Manni, deserves all the flowers.
 
-Good non-profits are possible and important!</content>
-  </entry>
-  <entry>
-    <id>https://x.com/trq212/status/2131522628024488300</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2131522628024488300" rel="alternate" />
-    <published>2026-12-11T22:52:50.000Z</published>
-    <updated>2026-12-11T22:52:50.000Z</updated>
-    <author><name>Thariq</name></author>
-    <category term="twitter" />
-    <content type="text">This definitely exists in SF but it&apos;s centered towards very specific communities and I would love to see more diversity of people serving more diverse causes and communities.
+5. The music from Justice is incredible. The original songs are straight bangers and play at the right moments. I love Go Easy by Dua Lipa,  it&apos;s my go-to workout song now :)
 
-If you have friends you think would be excellent at this, you should encourage them and back them.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/zarazhangrui/status/2131510289493622913</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2131510289493622913" rel="alternate" />
-    <published>2026-12-11T22:03:49.000Z</published>
-    <updated>2026-12-11T22:03:49.000Z</updated>
-    <author><name>Zara Zhang</name></author>
-    <category term="twitter" />
-    <content type="text">latest exploration for personal website https://t.co/CyhNn0R99G</content>
-  </entry>
-  <entry>
-    <id>https://x.com/steipete/status/2131510053069087090</id>
-    <title>Peter Steinberger (@steipete)</title>
-    <link href="https://x.com/steipete/status/2131510053069087090" rel="alternate" />
-    <published>2026-12-11T22:02:52.000Z</published>
-    <updated>2026-12-11T22:02:52.000Z</updated>
-    <author><name>Peter Steinberger</name></author>
-    <category term="twitter" />
-    <content type="text">persistent reasoning is way better than /goal https://t.co/0QJFL2oLM5</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thenanyu/status/2131499527731589212</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2131499527731589212" rel="alternate" />
-    <published>2026-12-11T21:21:03.000Z</published>
-    <updated>2026-12-11T21:21:03.000Z</updated>
-    <author><name>Nan Yu</name></author>
-    <category term="twitter" />
-    <content type="text">At this point, the model is good enough where the most effective way to distribute single-player software is to send someone a pretty complete specification and just have their codex build it on their machine for them.
+6. I have no self-control with games, so I only jump in for masterpieces like Baldur&apos;s Gate 3, Cyberpunk 2077, and now GTA 6. This and Cyberpunk&apos;s Phantom Liberty are the best story-driven open world games I&apos;ve played. I have no regrets spending 70 hours and plan to finish the rest of the side missions.
 
-If they don&apos;t like exactly how it works out of the box, just prompt a couple of times and customize to their needs.
+7. It&apos;s clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don&apos;t think any AI is capable of generating anything close to this without human guidance. I&apos;m looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.
 
-This is the real malleable software, not a bucket of parts that you stick together and it never fits quite right.</content>
+tl;dr It&apos;s the best open world love story ever made, go play it.</content>
   </entry>
   <entry>
-    <id>https://x.com/thenanyu/status/2131495587371712803</id>
-    <title>Nan Yu (@thenanyu)</title>
-    <link href="https://x.com/thenanyu/status/2131495587371712803" rel="alternate" />
-    <published>2026-12-11T21:05:23.000Z</published>
-    <updated>2026-12-11T21:05:23.000Z</updated>
-    <author><name>Nan Yu</name></author>
+    <id>https://x.com/danshipper/status/2131884080262238450</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2131884080262238450" rel="alternate" />
+    <published>2026-12-12T22:49:07.000Z</published>
+    <updated>2026-12-12T22:49:07.000Z</updated>
+    <author><name>Dan Shipper</name></author>
     <category term="twitter" />
-    <content type="text">old gf and new gf are friends https://t.co/1Skr2Yf0FU</content>
+    <content type="text">see the full writeup on the @every frontier feed: https://t.co/4xsreOvWuq</content>
   </entry>
   <entry>
-    <id>https://x.com/thsottiaux/status/2131494304573215049</id>
+    <id>https://x.com/danshipper/status/2131883963006468135</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2131883963006468135" rel="alternate" />
+    <published>2026-12-12T22:48:39.000Z</published>
+    <updated>2026-12-12T22:48:39.000Z</updated>
+    <author><name>Dan Shipper</name></author>
+    <category term="twitter" />
+    <content type="text">see the full experiment writeup on the @every frontier feed: https://t.co/PqUtuPDOZF</content>
+  </entry>
+  <entry>
+    <id>https://x.com/danshipper/status/2131880392089075846</id>
+    <title>Dan Shipper (@danshipper)</title>
+    <link href="https://x.com/danshipper/status/2131880392089075846" rel="alternate" />
+    <published>2026-12-12T22:34:28.000Z</published>
+    <updated>2026-12-12T22:34:28.000Z</updated>
+    <author><name>Dan Shipper</name></author>
+    <category term="twitter" />
+    <content type="text">GPT-6.3 Astra&apos;s Persistent mode visualized:
+
+This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY</content>
+  </entry>
+  <entry>
+    <id>https://x.com/sama/status/2131870791688175710</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2131870791688175710" rel="alternate" />
+    <published>2026-12-12T21:56:19.000Z</published>
+    <updated>2026-12-12T21:56:19.000Z</updated>
+    <author><name>Sam Altman</name></author>
+    <category term="twitter" />
+    <content type="text">6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and
+
+it can even order you a lobster salad</content>
+  </entry>
+  <entry>
+    <id>https://x.com/thsottiaux/status/2131869234397696476</id>
     <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2131494304573215049" rel="alternate" />
-    <published>2026-12-11T21:00:18.000Z</published>
-    <updated>2026-12-11T21:00:18.000Z</updated>
+    <link href="https://x.com/thsottiaux/status/2131869234397696476" rel="alternate" />
+    <published>2026-12-12T21:50:08.000Z</published>
+    <updated>2026-12-12T21:50:08.000Z</updated>
     <author><name>Thibault Sottiaux</name></author>
     <category term="twitter" />
-    <content type="text">Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 
-
-Another fun fact, today is OpenAI&apos;s 11th birthday. It&apos;s December 11. Tweet went out at 11:11.
-
-Two reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4</content>
+    <content type="text">Speeds are back within target. Go wild. https://t.co/eP713RGAkg</content>
   </entry>
   <entry>
-    <id>https://x.com/zarazhangrui/status/2131493777907003718</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2131493777907003718" rel="alternate" />
-    <published>2026-12-11T20:58:12.000Z</published>
-    <updated>2026-12-11T20:58:12.000Z</updated>
-    <author><name>Zara Zhang</name></author>
+    <id>https://x.com/garrytan/status/2131863228859011305</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2131863228859011305" rel="alternate" />
+    <published>2026-12-12T21:26:16.000Z</published>
+    <updated>2026-12-12T21:26:16.000Z</updated>
+    <author><name>Garry Tan</name></author>
     <category term="twitter" />
-    <content type="text">AI is turning everyone into sameness
-
-People need a better way to express their individuality and taste https://t.co/DNKiNgWY8S</content>
+    <content type="text">New goals and objectives unlocked https://t.co/tngoLxsGWB</content>
   </entry>
   <entry>
-    <id>https://x.com/levie/status/2131487204321202420</id>
-    <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2131487204321202420" rel="alternate" />
-    <published>2026-12-11T20:32:05.000Z</published>
-    <updated>2026-12-11T20:32:05.000Z</updated>
-    <author><name>Aaron Levie</name></author>
+    <id>https://x.com/garrytan/status/2131862450823905352</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2131862450823905352" rel="alternate" />
+    <published>2026-12-12T21:23:11.000Z</published>
+    <updated>2026-12-12T21:23:11.000Z</updated>
+    <author><name>Garry Tan</name></author>
     <category term="twitter" />
-    <content type="text">GPT-6.3 Astra is another insane jump in model progress across a variety of domains. 
+    <content type="text">Something worth considering. The model itself is just the core engine of superintelligence. 
 
-The biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. 
-
-We tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.
-
-As agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.</content>
+There is still magic in wiring up the mechanisms around it https://t.co/QO6hRBU6v4</content>
   </entry>
   <entry>
-    <id>https://x.com/mattturck/status/2131484834409111726</id>
+    <id>https://x.com/mattturck/status/2131861031291125829</id>
     <title>Matt Turck (@mattturck)</title>
-    <link href="https://x.com/mattturck/status/2131484834409111726" rel="alternate" />
-    <published>2026-12-11T20:22:40.000Z</published>
-    <updated>2026-12-11T20:22:40.000Z</updated>
+    <link href="https://x.com/mattturck/status/2131861031291125829" rel="alternate" />
+    <published>2026-12-12T21:17:32.000Z</published>
+    <updated>2026-12-12T21:17:32.000Z</updated>
     <author><name>Matt Turck</name></author>
     <category term="twitter" />
-    <content type="text">New level of success in tech unlocked: are you even adorable https://t.co/lIRnTYoFZU</content>
+    <content type="text">Years of hot takes on X only to get mogged in one day by an account named Dario Amodei’s Horse</content>
   </entry>
   <entry>
-    <id>https://x.com/danshipper/status/2131471281119977977</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2131471281119977977" rel="alternate" />
-    <published>2026-12-11T19:28:48.000Z</published>
-    <updated>2026-12-11T19:28:48.000Z</updated>
-    <author><name>Dan Shipper</name></author>
+    <id>https://x.com/petergyang/status/2131856665037418497</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2131856665037418497" rel="alternate" />
+    <published>2026-12-12T21:00:11.000Z</published>
+    <updated>2026-12-12T21:00:11.000Z</updated>
+    <author><name>Peter Yang</name></author>
     <category term="twitter" />
-    <content type="text">Astra 6.3 seems to have more casual and relatable writing patterns than 6.2 and every other frontier model
+    <content type="text">I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch.
 
-it tends to use &quot;you&quot; and talk about concrete things in the world much more than other models: https://t.co/6NKDicvDYb</content>
+Can you guess which one is Neon and which one is Astra?
+
+📌 Watch my video to find out: https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X</content>
   </entry>
   <entry>
-    <id>https://x.com/danshipper/status/2131471022029160857</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2131471022029160857" rel="alternate" />
-    <published>2026-12-11T19:27:47.000Z</published>
-    <updated>2026-12-11T19:27:47.000Z</updated>
-    <author><name>Dan Shipper</name></author>
+    <id>https://x.com/swyx/status/2131853860335694292</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2131853860335694292" rel="alternate" />
+    <published>2026-12-12T20:49:02.000Z</published>
+    <updated>2026-12-12T20:49:02.000Z</updated>
+    <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">here&apos;s how Astra 6.3 writes vs other frontier models
-
-each line is a sentence as long as its word count, when a new sentence starts the line turns right. grey is meta commentary
-
-you can see astra has short sentences and short answers. its concision is its strenght and its weakness
-
-you can also see why people love Neon—its shapes are just fresh:</content>
+    <content type="text">@bramus try here https://t.co/RkerFc9lFW https://t.co/A4VCpvwfoX</content>
   </entry>
   <entry>
-    <id>https://x.com/danshipper/status/2131469106389905879</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2131469106389905879" rel="alternate" />
-    <published>2026-12-11T19:20:10.000Z</published>
-    <updated>2026-12-11T19:20:10.000Z</updated>
-    <author><name>Dan Shipper</name></author>
+    <id>https://x.com/trq212/status/2131839966821163019</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2131839966821163019" rel="alternate" />
+    <published>2026-12-12T19:53:50.000Z</published>
+    <updated>2026-12-12T19:53:50.000Z</updated>
+    <author><name>Thariq</name></author>
     <category term="twitter" />
-    <content type="text">really interesting perspective on Astra 6.3 from Katie: https://t.co/NdWotjyv9f</content>
+    <content type="text">I would love more high quality “short form” games- like I’d play for 30 min to 1 hour and pay $5 https://t.co/hNnSmcjR1s</content>
   </entry>
   <entry>
-    <id>https://x.com/rauchg/status/2131440812827525386</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2131440812827525386" rel="alternate" />
-    <published>2026-12-11T17:27:44.000Z</published>
-    <updated>2026-12-11T17:27:44.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
+    <id>https://x.com/sama/status/2131815797458923800</id>
+    <title>Sam Altman (@sama)</title>
+    <link href="https://x.com/sama/status/2131815797458923800" rel="alternate" />
+    <published>2026-12-12T18:17:47.000Z</published>
+    <updated>2026-12-12T18:17:47.000Z</updated>
+    <author><name>Sam Altman</name></author>
     <category term="twitter" />
-    <content type="text">The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…</content>
+    <content type="text">enjoy! https://t.co/kCnBXPhdu2</content>
   </entry>
   <entry>
-    <id>https://x.com/alexalbert__/status/2131429732638142839</id>
-    <title>Alex Albert (@alexalbert__)</title>
-    <link href="https://x.com/alexalbert__/status/2131429732638142839" rel="alternate" />
-    <published>2026-12-11T16:43:42.000Z</published>
-    <updated>2026-12-11T16:43:42.000Z</updated>
-    <author><name>Alex Albert</name></author>
+    <id>https://x.com/levie/status/2131805294619676965</id>
+    <title>Aaron Levie (@levie)</title>
+    <link href="https://x.com/levie/status/2131805294619676965" rel="alternate" />
+    <published>2026-12-12T17:36:03.000Z</published>
+    <updated>2026-12-12T17:36:03.000Z</updated>
+    <author><name>Aaron Levie</name></author>
     <category term="twitter" />
-    <content type="text">listen to the first episodes wherever you get your pods
-https://t.co/KnPOTjCFY0</content>
-  </entry>
-  <entry>
-    <id>https://x.com/alexalbert__/status/2131429731061146017</id>
-    <title>Alex Albert (@alexalbert__)</title>
-    <link href="https://x.com/alexalbert__/status/2131429731061146017" rel="alternate" />
-    <published>2026-12-11T16:43:42.000Z</published>
-    <updated>2026-12-11T16:43:42.000Z</updated>
-    <author><name>Alex Albert</name></author>
-    <category term="twitter" />
-    <content type="text">They let me host a podcast
+    <content type="text">The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. 
 
-If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome
+Because we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools. And for any field where a tool doesn’t exist, we can generally expect them to come.
 
-Reply here or send a voice note to podcast at anthropic dot com and you might end up on the show https://t.co/pRjxzU1yJ6</content>
+As a result, the leverage you’re seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields that are heavily driven by how much information you can process or create to produce value. Crazy times.</content>
   </entry>
   <entry>
-    <id>https://www.youtube.com/@DataDrivenNYC/videos</id>
-    <title>The MAD Podcast with Matt Turck: Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)</title>
-    <link href="https://www.youtube.com/@DataDrivenNYC/videos" rel="alternate" />
-    <published>2026-12-10T12:30:00.000Z</published>
-    <updated>2026-12-10T12:30:00.000Z</updated>
-    <author><name>The MAD Podcast with Matt Turck</name></author>
+    <id>https://x.com/realmadhuguru/status/2131799173200855454</id>
+    <title>Madhu Guru (@realmadhuguru)</title>
+    <link href="https://x.com/realmadhuguru/status/2131799173200855454" rel="alternate" />
+    <published>2026-12-12T17:11:44.000Z</published>
+    <updated>2026-12-12T17:11:44.000Z</updated>
+    <author><name>Madhu Guru</name></author>
+    <category term="twitter" />
+    <content type="text">I got sick of my toddler&apos;s illogical arguments so I formalized all her statements from the last 1 week into Lean and presented her with mathematically verifiable proofs.
+
+holy shit she still doesn’t get it.
+
+someone talk some sense into her.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/joshwoodward/status/2131796260906803644</id>
+    <title>Josh Woodward (@joshwoodward)</title>
+    <link href="https://x.com/joshwoodward/status/2131796260906803644" rel="alternate" />
+    <published>2026-12-12T17:00:10.000Z</published>
+    <updated>2026-12-12T17:00:10.000Z</updated>
+    <author><name>Josh Woodward</name></author>
+    <category term="twitter" />
+    <content type="text">Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I&apos;ve seen anyone post a video (yet) of how to clean them all up! Have you found it? https://t.co/4eGcC4UeHq</content>
+  </entry>
+  <entry>
+    <id>https://x.com/adityaag/status/2131796031075680326</id>
+    <title>Aditya Agarwal (@adityaag)</title>
+    <link href="https://x.com/adityaag/status/2131796031075680326" rel="alternate" />
+    <published>2026-12-12T16:59:15.000Z</published>
+    <updated>2026-12-12T16:59:15.000Z</updated>
+    <author><name>Aditya Agarwal</name></author>
+    <category term="twitter" />
+    <content type="text">Super informative report:
+https://t.co/E3Z6QY1KuC
+
+One takeaway: Open Models get used, Closed Models get paid.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2131728344714772732</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2131728344714772732" rel="alternate" />
+    <published>2026-12-12T12:30:17.000Z</published>
+    <updated>2026-12-12T12:30:17.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">I came home after 18 months, and this was the first time I could unleash all the latest models at my parent&apos;s house. 
+
+In just an hour, it was able to..
+
+&gt; spot a dead ethernet cable that was hobbling the internet, and boosted speed by 3x. updated all the network settings to ensure it&apos;s optimized for the devices. 
+
+&gt; unbloated both the living TV and parents TV and made its UX far far better
+
+&gt; custom built a security camera app that is far superior than the random junk the consultant put it up (also easy to port to a mobile app)
+
+All with a literal &quot;claude look at the network, look up all my twitter bookmarks and fix please&quot;
+
+Next step, looking all the subs my parents are paying for and seeing if they can haggle. That is the true test. 
+
+What a wonderful world 😅</content>
+  </entry>
+  <entry>
+    <id>https://x.com/swyx/status/2131660072971342019</id>
+    <title>Swyx (@swyx)</title>
+    <link href="https://x.com/swyx/status/2131660072971342019" rel="alternate" />
+    <published>2026-12-12T07:59:00.000Z</published>
+    <updated>2026-12-12T07:59:00.000Z</updated>
+    <author><name>Swyx</name></author>
+    <category term="twitter" />
+    <content type="text">anyone building any app with search at all should drop in @bramus&apos; https://t.co/qfRQGcTRR9 component immediately. https://t.co/GydmDkcnJM https://t.co/tMRcgN5o4z</content>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/watch?v=K-7ml6dpVJo</id>
+    <title>No Priors: How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI</title>
+    <link href="https://www.youtube.com/watch?v=K-7ml6dpVJo" rel="alternate" />
+    <published>2026-12-10T11:00:00.000Z</published>
+    <updated>2026-12-10T11:00:00.000Z</updated>
+    <author><name>No Priors</name></author>
     <category term="podcast" />
-    <content type="text">Speaker 1 | 00:00 - 00:27
-Over the next six to twelve months, every piece of software will probably need to be rewritten or at least parts of it will need to be rewritten, which is crazy and a little bit scary. Now is the time to, pardon my language, but haul ass and make these changes because the reality is, like, if you were to if you were to ask me in 2024 the odds that the Riemann hypothesis would be proven in 2026, I would have said, what... Put a gun to my head, take all my money. There&apos;s ...</content>
+    <content type="text">Speaker 1 | 00:00 - 00:22
+I firmly believe that someday Devon will replace me as CEO. It&apos;s very clear that any kind of specific knowledge work that humans do, like, there&apos;s no reason to expect that computers can&apos;t also do the same. Every major organization in the world should be going, like, five x faster. Someday, we will get to see what it&apos;s like, you know, to truly run a company perfectly. Like, every single strategic decision, you just made the exact right one.
+
+Speaker 1 | 00:22 - 00:26
+I d...</content>
   </entry>
 </feed>
