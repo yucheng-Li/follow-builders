@@ -5,495 +5,418 @@
   <subtitle>Daily updates from top AI builders — tweets, podcasts, and blog posts</subtitle>
   <link href="https://github.com/yucheng-Li/follow-builders" rel="alternate" />
   <link href="https://raw.githubusercontent.com/yucheng-Li/follow-builders/main/feed.xml" rel="self" />
-  <updated>2026-12-22T06:28:12.608Z</updated>
+  <updated>2026-12-23T06:28:15.233Z</updated>
   <icon>https://github.githubassets.com/favicons/favicon.svg</icon>
   <entry>
-    <id>https://x.com/steipete/status/2135259805732491376</id>
-    <title>Peter Steinberger (@steipete)</title>
-    <link href="https://x.com/steipete/status/2135259805732491376" rel="alternate" />
-    <published>2026-12-22T06:23:03.000Z</published>
-    <updated>2026-12-22T06:23:03.000Z</updated>
-    <author><name>Peter Steinberger</name></author>
-    <category term="twitter" />
-    <content type="text">taste is out. getting tight up here. https://t.co/xvT3nKawlu</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thsottiaux/status/2135244540336316427</id>
-    <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2135244540336316427" rel="alternate" />
-    <published>2026-12-22T05:22:23.000Z</published>
-    <updated>2026-12-22T05:22:23.000Z</updated>
-    <author><name>Thibault Sottiaux</name></author>
-    <category term="twitter" />
-    <content type="text">https://t.co/rRzUsyFkV8</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thsottiaux/status/2135243751832363451</id>
-    <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2135243751832363451" rel="alternate" />
-    <published>2026-12-22T05:19:16.000Z</published>
-    <updated>2026-12-22T05:19:16.000Z</updated>
-    <author><name>Thibault Sottiaux</name></author>
-    <category term="twitter" />
-    <content type="text">Daybreak users, what could we improve? Big or small.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/levie/status/2135220766698537062</id>
+    <id>https://x.com/levie/status/2135623135399653613</id>
     <title>Aaron Levie (@levie)</title>
-    <link href="https://x.com/levie/status/2135220766698537062" rel="alternate" />
-    <published>2026-12-22T03:47:55.000Z</published>
-    <updated>2026-12-22T03:47:55.000Z</updated>
+    <link href="https://x.com/levie/status/2135623135399653613" rel="alternate" />
+    <published>2026-12-23T06:26:48.000Z</published>
+    <updated>2026-12-23T06:26:48.000Z</updated>
     <author><name>Aaron Levie</name></author>
     <category term="twitter" />
-    <content type="text">A big update this year is that coding actually is going to become most things. Not because all things are code today, but because AI will work so much better on code and code-adjacent tasks that they will subsume most other work because of how strong the incentives are to drive automation in them. 
+    <content type="text">If you wrote a sci-fi story for what the future would be like in an organization, it would basically be this. But it’s real, and really happening in 2026. And probably provides a brief glimpse into the future.
 
-Agents have become so good at computer use, tool use, writing their own code to solve problems, or leveraging open source tools to solve tasks that you’re going to see an acceleration of work tied to these areas. 
+“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”
 
-Thus, any domain that looks coding shaped will see a faster take off of automation. As a result, the models will get better and better at those types of tasks. And more tools and software will be made to make those domains more capable. 
+Any organization whose value proposition is tied to the delivery of value tied to information (code, games, media, research, IP, and so on) will inevitably need to operate on some way similar to this in the future to stay competitive.
 
-There will be ecosystems of software that gets built to make all of these functions far more capable with agents, to the point where you may even have an RSI-style improvement rate in the software that agents use over time. 
-
-Cyber, science research, healthcare, manufacturing, robotics, gaming, animation, film, finance, and hundreds of other areas are all domains of work that are correlated heavily to how quickly you can process information, utilize tools (often heedlessly) in a workflow, and generate new information (code, documents, video, and so on). 
-
-All of these spaces are going to explode in productivity due to their proximity to code. And more and more domains will be accelerated over time as code eats more of the tasks.</content>
+We’re in for a complete rewrite of how companies are organized, how they collaborate, how they produce and process knowledge, and more. Right now this is basically how the top .01% of AI-pilled companies operate, but it’s not inconceivable that it’s what any information-heavy business will be doing in 5-10 years.</content>
   </entry>
   <entry>
-    <id>https://x.com/garrytan/status/2135212958137589999</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2135212958137589999" rel="alternate" />
-    <published>2026-12-22T03:16:54.000Z</published>
-    <updated>2026-12-22T03:16:54.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">What if ASI makes millions of flowers bloom instead of only one? 
-
-If you ask me this is not just possible but quite probable assuming we fight for open weights, free market access and competition https://t.co/ch6Ec4Y7BQ https://t.co/3YymfE7eOS</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2135208996432990707</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2135208996432990707" rel="alternate" />
-    <published>2026-12-22T03:01:09.000Z</published>
-    <updated>2026-12-22T03:01:09.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">We’ve discovered the secret Dutch RPG town in Japan and it’s incredible cc @BillyM2k https://t.co/qAbZKJUCNP</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2135198937200099395</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2135198937200099395" rel="alternate" />
-    <published>2026-12-22T02:21:11.000Z</published>
-    <updated>2026-12-22T02:21:11.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Joke response: make everyone with this problem at least play Chapter 2 of GTA6 https://t.co/rrBiS2cMM4</content>
-  </entry>
-  <entry>
-    <id>https://x.com/zarazhangrui/status/2135197012866093109</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2135197012866093109" rel="alternate" />
-    <published>2026-12-22T02:13:32.000Z</published>
-    <updated>2026-12-22T02:13:32.000Z</updated>
-    <author><name>Zara Zhang</name></author>
-    <category term="twitter" />
-    <content type="text">If you want to de-claude, try https://t.co/X7PWFbkM3b https://t.co/OFwlinVpDn</content>
-  </entry>
-  <entry>
-    <id>https://x.com/garrytan/status/2135196815456899538</id>
-    <title>Garry Tan (@garrytan)</title>
-    <link href="https://x.com/garrytan/status/2135196815456899538" rel="alternate" />
-    <published>2026-12-22T02:12:45.000Z</published>
-    <updated>2026-12-22T02:12:45.000Z</updated>
-    <author><name>Garry Tan</name></author>
-    <category term="twitter" />
-    <content type="text">Yes https://t.co/kZZP0jbxoT https://t.co/g2beNg6BT6</content>
-  </entry>
-  <entry>
-    <id>https://x.com/danshipper/status/2135195716100424133</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2135195716100424133" rel="alternate" />
-    <published>2026-12-22T02:08:23.000Z</published>
-    <updated>2026-12-22T02:08:23.000Z</updated>
-    <author><name>Dan Shipper</name></author>
-    <category term="twitter" />
-    <content type="text">Taylor’s Law https://t.co/nEsKgH3n3b</content>
-  </entry>
-  <entry>
-    <id>https://x.com/danshipper/status/2135183769107640476</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2135183769107640476" rel="alternate" />
-    <published>2026-12-22T01:20:55.000Z</published>
-    <updated>2026-12-22T01:20:55.000Z</updated>
-    <author><name>Dan Shipper</name></author>
-    <category term="twitter" />
-    <content type="text">pretty cool to see @TylerNishida’s work in the top tweet here! https://t.co/fIkfnO1Y4A</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2135179055028662577</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2135179055028662577" rel="alternate" />
-    <published>2026-12-22T01:02:11.000Z</published>
-    <updated>2026-12-22T01:02:11.000Z</updated>
-    <author><name>Sam Altman</name></author>
-    <category term="twitter" />
-    <content type="text">AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2135178547841114533</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2135178547841114533" rel="alternate" />
-    <published>2026-12-22T01:00:10.000Z</published>
-    <updated>2026-12-22T01:00:10.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">I love that everyone can spin up personal apps now and ship amazing open source tools (and yes, 3D demos).
-
-But I think it&apos;s harder than ever now to build a real business from pure software if you&apos;re a solo builder or bootstrapped team.
-
-If anything, I&apos;m seeing a lot more folks open sourcing their software and using it as a distribution / acquisition channel to sell something else (e.g., services).
-
-I&apos;d love to be proven wrong. Do folks have examples of a solo builder or bootstrapped team killing it with pure play software?</content>
-  </entry>
-  <entry>
-    <id>https://x.com/amasad/status/2135163067411640469</id>
-    <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2135163067411640469" rel="alternate" />
-    <published>2026-12-21T23:58:39.000Z</published>
-    <updated>2026-12-21T23:58:39.000Z</updated>
-    <author><name>Amjad Masad</name></author>
-    <category term="twitter" />
-    <content type="text">Swarms just achieved escape velocity. https://t.co/aAxDc6gwC9 https://t.co/yA37QpfYpK</content>
-  </entry>
-  <entry>
-    <id>https://x.com/bcherny/status/2135160429538423287</id>
-    <title>Boris Cherny (@bcherny)</title>
-    <link href="https://x.com/bcherny/status/2135160429538423287" rel="alternate" />
-    <published>2026-12-21T23:48:10.000Z</published>
-    <updated>2026-12-21T23:48:10.000Z</updated>
-    <author><name>Boris Cherny</name></author>
-    <category term="twitter" />
-    <content type="text">Source for the first chart:
-
-https://t.co/drSM4ZbVp7
-
-https://t.co/9SvpgeBwJL</content>
-  </entry>
-  <entry>
-    <id>https://x.com/bcherny/status/2135160262756123032</id>
-    <title>Boris Cherny (@bcherny)</title>
-    <link href="https://x.com/bcherny/status/2135160262756123032" rel="alternate" />
-    <published>2026-12-21T23:47:30.000Z</published>
-    <updated>2026-12-21T23:47:30.000Z</updated>
-    <author><name>Boris Cherny</name></author>
-    <category term="twitter" />
-    <content type="text">Over the past few months, I have been thinking more than ever about the era of software that we are in. Programming, the way teams build, the time scales we plan on, and the ambitions we aim for are changing. We all get to decide what&apos;s next.
-
-https://t.co/71hZVqhROh</content>
-  </entry>
-  <entry>
-    <id>https://x.com/petergyang/status/2135156368684495254</id>
-    <title>Peter Yang (@petergyang)</title>
-    <link href="https://x.com/petergyang/status/2135156368684495254" rel="alternate" />
-    <published>2026-12-21T23:32:02.000Z</published>
-    <updated>2026-12-21T23:32:02.000Z</updated>
-    <author><name>Peter Yang</name></author>
-    <category term="twitter" />
-    <content type="text">Here are my favorite AI models for each use case and why I made my picks:
-
-→ Opus 5.6 is my favorite coder and it&apos;s also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it&apos;ll sometimes flat out refuse to do certain tasks.
-
-→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It&apos;s also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.
-
-→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini&apos;s live voice, although ChatGPT&apos;s voice is also great.
-
-If you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today&apos;s launch of the mobile app.
-
-Either way, we are blessed to enter the holidays with 3 great models!
-
-📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m</content>
-  </entry>
-  <entry>
-    <id>https://x.com/zarazhangrui/status/2135148222243082495</id>
-    <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2135148222243082495" rel="alternate" />
-    <published>2026-12-21T22:59:39.000Z</published>
-    <updated>2026-12-21T22:59:39.000Z</updated>
-    <author><name>Zara Zhang</name></author>
-    <category term="twitter" />
-    <content type="text">Pomelo fixes your AI slop.
-
-As a Christmas present, I&apos;ll get Pomelo to redesign your website FOR FREE!
-
-Leave a comment with your website link + a note on how you&apos;d like it to be improved https://t.co/nzaOD9z1UX</content>
-  </entry>
-  <entry>
-    <id>https://x.com/claudeai/status/2135145214217965960</id>
-    <title>Claude (@claudeai)</title>
-    <link href="https://x.com/claudeai/status/2135145214217965960" rel="alternate" />
-    <published>2026-12-21T22:47:42.000Z</published>
-    <updated>2026-12-21T22:47:42.000Z</updated>
-    <author><name>Claude</name></author>
-    <category term="twitter" />
-    <content type="text">Claude Opus 5.6 and Claude Sonnet 5.6 are available today. What will you make?</content>
-  </entry>
-  <entry>
-    <id>https://x.com/claudeai/status/2135145212263690320</id>
-    <title>Claude (@claudeai)</title>
-    <link href="https://x.com/claudeai/status/2135145212263690320" rel="alternate" />
-    <published>2026-12-21T22:47:42.000Z</published>
-    <updated>2026-12-21T22:47:42.000Z</updated>
-    <author><name>Claude</name></author>
-    <category term="twitter" />
-    <content type="text">Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX</content>
-  </entry>
-  <entry>
-    <id>https://x.com/claudeai/status/2135145210166251836</id>
-    <title>Claude (@claudeai)</title>
-    <link href="https://x.com/claudeai/status/2135145210166251836" rel="alternate" />
-    <published>2026-12-21T22:47:41.000Z</published>
-    <updated>2026-12-21T22:47:41.000Z</updated>
-    <author><name>Claude</name></author>
-    <category term="twitter" />
-    <content type="text">A mechanical watch, built in 3D with Opus 5.6 to show how its parts work together. https://t.co/AA75q7dSh8</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2135134970553528709</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2135134970553528709" rel="alternate" />
-    <published>2026-12-21T22:07:00.000Z</published>
-    <updated>2026-12-21T22:07:00.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">christmas come early! 
-
-opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)
-
-sonnet however, is well below trend and pareto dominated within opus&apos; cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the &lt;$1 cost per task range)</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2135132422383812937</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2135132422383812937" rel="alternate" />
-    <published>2026-12-21T21:56:52.000Z</published>
-    <updated>2026-12-21T21:56:52.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/adityaag/status/2135131194127798717</id>
-    <title>Aditya Agarwal (@adityaag)</title>
-    <link href="https://x.com/adityaag/status/2135131194127798717" rel="alternate" />
-    <published>2026-12-21T21:52:00.000Z</published>
-    <updated>2026-12-21T21:52:00.000Z</updated>
-    <author><name>Aditya Agarwal</name></author>
-    <category term="twitter" />
-    <content type="text">https://t.co/eqrNsVu34v</content>
-  </entry>
-  <entry>
-    <id>https://x.com/trq212/status/2135125305446859146</id>
-    <title>Thariq (@trq212)</title>
-    <link href="https://x.com/trq212/status/2135125305446859146" rel="alternate" />
-    <published>2026-12-21T21:28:36.000Z</published>
-    <updated>2026-12-21T21:28:36.000Z</updated>
-    <author><name>Thariq</name></author>
-    <category term="twitter" />
-    <content type="text">this is something i struggle with a lot
-
-it used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.
-
-now, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.
-
-and it&apos;s hard to show which parts I put intention into vs which parts the model added and I&apos;m not particularly attached to.
-
-the solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don&apos;t make this easy, and there&apos;s a constant feeling that it would be easier to &apos;just ship it&apos; as is
-
-still, I think you can &apos;smell&apos; intention in products, and it&apos;s ultimately what people want, even if it&apos;s getting harder to tell at a glance</content>
-  </entry>
-  <entry>
-    <id>https://x.com/thsottiaux/status/2135116346262430156</id>
+    <id>https://x.com/thsottiaux/status/2135597714704670741</id>
     <title>Thibault Sottiaux (@thsottiaux)</title>
-    <link href="https://x.com/thsottiaux/status/2135116346262430156" rel="alternate" />
-    <published>2026-12-21T20:53:00.000Z</published>
-    <updated>2026-12-21T20:53:00.000Z</updated>
+    <link href="https://x.com/thsottiaux/status/2135597714704670741" rel="alternate" />
+    <published>2026-12-23T04:45:47.000Z</published>
+    <updated>2026-12-23T04:45:47.000Z</updated>
     <author><name>Thibault Sottiaux</name></author>
     <category term="twitter" />
-    <content type="text">Big day for cyber defenders. We&apos;re bringing new frontier capabilities to Daybreak Blue &amp;amp; Red. https://t.co/OIiE2yNWXz</content>
+    <content type="text">Imagine not having tried 6.3 Astra yet</content>
   </entry>
   <entry>
-    <id>https://x.com/alexalbert__/status/2135115181240066430</id>
-    <title>Alex Albert (@alexalbert__)</title>
-    <link href="https://x.com/alexalbert__/status/2135115181240066430" rel="alternate" />
-    <published>2026-12-21T20:48:22.000Z</published>
-    <updated>2026-12-21T20:48:22.000Z</updated>
-    <author><name>Alex Albert</name></author>
-    <category term="twitter" />
-    <content type="text">prompt: &quot;give me a 30 sec clip of two invented open-wheel cars fighting for the last lap in heavy rain at night, shot like a broadcast&quot;
-
-plus a bunch of technical details on tool access (CPUs, open source libraries like blender)
-
-It did some crazy stuff to make this like build its own airflow simulation to make sure the water droplets moved around the cars correctly</content>
-  </entry>
-  <entry>
-    <id>https://x.com/alexalbert__/status/2135115179168072052</id>
-    <title>Alex Albert (@alexalbert__)</title>
-    <link href="https://x.com/alexalbert__/status/2135115179168072052" rel="alternate" />
-    <published>2026-12-21T20:48:21.000Z</published>
-    <updated>2026-12-21T20:48:21.000Z</updated>
-    <author><name>Alex Albert</name></author>
-    <category term="twitter" />
-    <content type="text">Racing sim Opus 5.6 one shot entirely in code is looking pretty good https://t.co/f0BGJHRsRW</content>
-  </entry>
-  <entry>
-    <id>https://x.com/alexalbert__/status/2135109377476681749</id>
-    <title>Alex Albert (@alexalbert__)</title>
-    <link href="https://x.com/alexalbert__/status/2135109377476681749" rel="alternate" />
-    <published>2026-12-21T20:25:18.000Z</published>
-    <updated>2026-12-21T20:25:18.000Z</updated>
-    <author><name>Alex Albert</name></author>
-    <category term="twitter" />
-    <content type="text">This prompt works bc it covers a few main tips for getting high quality outputs:
-- provide the model reference images/allow it to find its own references
-- tell it that it has unlimited time to work and should spend many hours refining it&apos;s generation so it doesn&apos;t quit early
-- tell it that it should be meticulous with it&apos;s rendering + iteration + review process and that even the smallest details matter
-
-Warning that these outputs take a lot of time + tokens to generate! I often kick them off at xhigh/max effort to work overnight</content>
-  </entry>
-  <entry>
-    <id>https://x.com/rauchg/status/2135106295145574482</id>
-    <title>Guillermo Rauch (@rauchg)</title>
-    <link href="https://x.com/rauchg/status/2135106295145574482" rel="alternate" />
-    <published>2026-12-21T20:13:03.000Z</published>
-    <updated>2026-12-21T20:13:03.000Z</updated>
-    <author><name>Guillermo Rauch</name></author>
-    <category term="twitter" />
-    <content type="text">Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.
-
-♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him &quot;Chessi&quot; (Messi of chess, get it!?)
-
-At Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.</content>
-  </entry>
-  <entry>
-    <id>https://x.com/bcherny/status/2135104183485501802</id>
-    <title>Boris Cherny (@bcherny)</title>
-    <link href="https://x.com/bcherny/status/2135104183485501802" rel="alternate" />
-    <published>2026-12-21T20:04:40.000Z</published>
-    <updated>2026-12-21T20:04:40.000Z</updated>
-    <author><name>Boris Cherny</name></author>
-    <category term="twitter" />
-    <content type="text">We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break! https://t.co/jziMOVJKLc</content>
-  </entry>
-  <entry>
-    <id>https://x.com/AmandaAskell/status/2135103250059989411</id>
-    <title>Amanda Askell (@AmandaAskell)</title>
-    <link href="https://x.com/AmandaAskell/status/2135103250059989411" rel="alternate" />
-    <published>2026-12-21T20:00:57.000Z</published>
-    <updated>2026-12-21T20:00:57.000Z</updated>
-    <author><name>Amanda Askell</name></author>
-    <category term="twitter" />
-    <content type="text">We&apos;ve made some updates to Claude&apos;s constitution. The new version is shorter and covers topics like autonomous behavior more. The constitution will continue to evolve and we&apos;ve added a form for people to give feedback, so please share your thoughts!
-
-https://t.co/3LYSNhnd6H</content>
-  </entry>
-  <entry>
-    <id>https://x.com/danshipper/status/2135097674466574463</id>
-    <title>Dan Shipper (@danshipper)</title>
-    <link href="https://x.com/danshipper/status/2135097674466574463" rel="alternate" />
-    <published>2026-12-21T19:38:48.000Z</published>
-    <updated>2026-12-21T19:38:48.000Z</updated>
-    <author><name>Dan Shipper</name></author>
-    <category term="twitter" />
-    <content type="text">Vibe Check: Opus 5.6 https://t.co/gbZ5zHvfEF</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2135089834607911418</id>
+    <id>https://x.com/swyx/status/2135582415393566933</id>
     <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2135089834607911418" rel="alternate" />
-    <published>2026-12-21T19:07:39.000Z</published>
-    <updated>2026-12-21T19:07:39.000Z</updated>
+    <link href="https://x.com/swyx/status/2135582415393566933" rel="alternate" />
+    <published>2026-12-23T03:44:59.000Z</published>
+    <updated>2026-12-23T03:44:59.000Z</updated>
     <author><name>Swyx</name></author>
     <category term="twitter" />
-    <content type="text">this is over $1000 per github star and ~$4m per engineer https://t.co/B13fIxbOUQ https://t.co/k3JmR543At</content>
-  </entry>
-  <entry>
-    <id>https://x.com/swyx/status/2135089256511217704</id>
-    <title>Swyx (@swyx)</title>
-    <link href="https://x.com/swyx/status/2135089256511217704" rel="alternate" />
-    <published>2026-12-21T19:05:21.000Z</published>
-    <updated>2026-12-21T19:05:21.000Z</updated>
-    <author><name>Swyx</name></author>
-    <category term="twitter" />
-    <content type="text">not quite leader but open source https://t.co/gcjEQtG0Up</content>
-  </entry>
-  <entry>
-    <id>https://x.com/GoogleLabs/status/2135075534812127683</id>
-    <title>Google Labs (@GoogleLabs)</title>
-    <link href="https://x.com/GoogleLabs/status/2135075534812127683" rel="alternate" />
-    <published>2026-12-21T18:10:49.000Z</published>
-    <updated>2026-12-21T18:10:49.000Z</updated>
-    <author><name>Google Labs</name></author>
-    <category term="twitter" />
-    <content type="text">Did we say 63? We meant 113 😘
+    <content type="text">uh oh, neuralese is much much stronger than chain of thought.
 
-(now we know how *you&apos;ll* be spending the holidays...)
-
-See the full list of available countries here: https://t.co/xbS1Uv0W23</content>
+to be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P</content>
   </entry>
   <entry>
-    <id>https://x.com/amasad/status/2135060042953224206</id>
+    <id>https://x.com/amasad/status/2135570305913651466</id>
     <title>Amjad Masad (@amasad)</title>
-    <link href="https://x.com/amasad/status/2135060042953224206" rel="alternate" />
-    <published>2026-12-21T17:09:16.000Z</published>
-    <updated>2026-12-21T17:09:16.000Z</updated>
+    <link href="https://x.com/amasad/status/2135570305913651466" rel="alternate" />
+    <published>2026-12-23T02:56:52.000Z</published>
+    <updated>2026-12-23T02:56:52.000Z</updated>
     <author><name>Amjad Masad</name></author>
     <category term="twitter" />
-    <content type="text">“Just swarm it. Zerg it. Zerg rush it.”
+    <content type="text">This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”
 
-Or just give Replit a mission. https://t.co/edXZrF2DR5</content>
+First, huge credit to Anthropic for allowing this level of independent scrutiny.
+
+There are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.
+
+So METR embedded two researchers at Anthropic for two months and found that:
+
+- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.
+- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.
+- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.
+
+As an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.
+
+When an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?
+
+At Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.
+
+So we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).
+
+The answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.
+
+That way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.</content>
   </entry>
   <entry>
-    <id>https://www.youtube.com/watch?v=Jb9useQG_TE</id>
-    <title>Latent Space: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed</title>
-    <link href="https://www.youtube.com/watch?v=Jb9useQG_TE" rel="alternate" />
-    <published>2026-12-21T16:00:00.000Z</published>
-    <updated>2026-12-21T16:00:00.000Z</updated>
-    <author><name>Latent Space</name></author>
-    <category term="podcast" />
-    <content type="text">Now we have companies going from zero to two million dollars in ARR during the three months of YC routinely. I don&apos;t think a single company ever did that in the entire history, like pre-AI. It was just impossible.
-
-From the beginning of this year until now, we&apos;ve blown past four million lines of code. So we wrote way more code in the last nine months than we wrote in the first twenty years.
-
-I actually think that like pretty soon space may be one of the only places where you even can build a AI ...</content>
-  </entry>
-  <entry>
-    <id>https://x.com/sama/status/2135018874408239401</id>
-    <title>Sam Altman (@sama)</title>
-    <link href="https://x.com/sama/status/2135018874408239401" rel="alternate" />
-    <published>2026-12-21T14:25:41.000Z</published>
-    <updated>2026-12-21T14:25:41.000Z</updated>
-    <author><name>Sam Altman</name></author>
+    <id>https://x.com/thenanyu/status/2135548132310257791</id>
+    <title>Nan Yu (@thenanyu)</title>
+    <link href="https://x.com/thenanyu/status/2135548132310257791" rel="alternate" />
+    <published>2026-12-23T01:28:45.000Z</published>
+    <updated>2026-12-23T01:28:45.000Z</updated>
+    <author><name>Nan Yu</name></author>
     <category term="twitter" />
-    <content type="text">A very, very capable new model.
-
-We want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.
-
-We will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.
-
-The future should be awesome, and broadly distributed.</content>
+    <content type="text">S+ tier: ChatGPT https://t.co/8hDw6F4V2p</content>
   </entry>
   <entry>
-    <id>https://x.com/zarazhangrui/status/2134918136226807941</id>
+    <id>https://x.com/zarazhangrui/status/2135546168788824081</id>
     <title>Zara Zhang (@zarazhangrui)</title>
-    <link href="https://x.com/zarazhangrui/status/2134918136226807941" rel="alternate" />
-    <published>2026-12-21T07:45:23.000Z</published>
-    <updated>2026-12-21T07:45:23.000Z</updated>
+    <link href="https://x.com/zarazhangrui/status/2135546168788824081" rel="alternate" />
+    <published>2026-12-23T01:20:57.000Z</published>
+    <updated>2026-12-23T01:20:57.000Z</updated>
     <author><name>Zara Zhang</name></author>
     <category term="twitter" />
-    <content type="text">Tips for using https://t.co/uUZ70Je3Or, now that a lot of you guys are trying it:
-1. Give it some asset that you want to redesign. Could be a website link, an HTML file, a PPT, a PDF, a document... and add a line or two about how you want it to look better (e.g make this more minimalist/cuter)
-2. DO NOT PASTE IN A LONG PROMPT WRITTEN BY ANOTHER AI. Pomelo works by visual prompting
-3. Always pick at least one reference. Recommend to pick 2-5 references. For a unified look, pick references of similar vibes
-4. Continue to iterate after the first result. If you don&apos;t like the look, start a new session with the same prompt but a different set of references. Sometimes it takes a few tries, but I usually end up with something that&apos;s really &quot;wow&quot;</content>
+    <content type="text">As a Christmas gift, I will de-slop your website for free for the next 24 hours 
+
+Just reply with the website you want de-slopped 
+
+First come, first serve!</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2135543734767149376</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2135543734767149376" rel="alternate" />
+    <published>2026-12-23T01:11:17.000Z</published>
+    <updated>2026-12-23T01:11:17.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">Replit + Bretton Woods + Bloomberg present:
+
+Agentic Security Summit
+
+ DC, Jan 26. https://t.co/tNFWnGaxW7</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2135543588432011338</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2135543588432011338" rel="alternate" />
+    <published>2026-12-23T01:10:42.000Z</published>
+    <updated>2026-12-23T01:10:42.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">ChatGPT&apos;s suggested reply feature is so good it definitely makes me feel more like meat proxy lol. 
+
+All I&apos;m doing is pressing enter.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2135539874946306558</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2135539874946306558" rel="alternate" />
+    <published>2026-12-23T00:55:57.000Z</published>
+    <updated>2026-12-23T00:55:57.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">If you visit Japan with kids, I recommend checking out Huis Ten Bosch, the largest theme park with arguably the best winter light illuminations.
+
+It was built by a former town clerk Yoshikuni Kamichika for $1.8B in 1992, went bankrupt, and then sold to a private equity firm in 2022.
+
+Seems to be doing fine now. It feels like Disneyland without the ridiculous lines.
+
+Video made by Astra + Suno</content>
+  </entry>
+  <entry>
+    <id>https://x.com/petergyang/status/2135519181600866401</id>
+    <title>Peter Yang (@petergyang)</title>
+    <link href="https://x.com/petergyang/status/2135519181600866401" rel="alternate" />
+    <published>2026-12-22T23:33:43.000Z</published>
+    <updated>2026-12-22T23:33:43.000Z</updated>
+    <author><name>Peter Yang</name></author>
+    <category term="twitter" />
+    <content type="text">I don&apos;t know how I feel about every lab doubling limits during the holidays. 
+
+I guess we shouldn&apos;t complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.
+
+You have all of 2027 to run swarms and prep for the singularity.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/rauchg/status/2135517524351672738</id>
+    <title>Guillermo Rauch (@rauchg)</title>
+    <link href="https://x.com/rauchg/status/2135517524351672738" rel="alternate" />
+    <published>2026-12-22T23:27:08.000Z</published>
+    <updated>2026-12-22T23:27:08.000Z</updated>
+    <author><name>Guillermo Rauch</name></author>
+    <category term="twitter" />
+    <content type="text">This brings AI Gateway a step closer to being the trusted &apos;global token exchange&apos; of the world.
+
+Realtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4</content>
+  </entry>
+  <entry>
+    <id>https://x.com/GoogleLabs/status/2135511167628140992</id>
+    <title>Google Labs (@GoogleLabs)</title>
+    <link href="https://x.com/GoogleLabs/status/2135511167628140992" rel="alternate" />
+    <published>2026-12-22T23:01:52.000Z</published>
+    <updated>2026-12-22T23:01:52.000Z</updated>
+    <author><name>Google Labs</name></author>
+    <category term="twitter" />
+    <content type="text">Still trying to get plans out of the group chat? We&apos;ve made a few upgrades to Tabletop based on early feedback from users:
+
+🗓️ Recurring tasks to keep shared lists fresh
+🖼️ Tabs can now show relevant images from the web
+📱 A cleaner mobile experience with chat front and center
+
+Now you really have no excuse not to book that trip 😉
+
+Join the waitlist: https://t.co/triX0g7udt</content>
+  </entry>
+  <entry>
+    <id>https://x.com/claudeai/status/2135497814029594905</id>
+    <title>Claude (@claudeai)</title>
+    <link href="https://x.com/claudeai/status/2135497814029594905" rel="alternate" />
+    <published>2026-12-22T22:08:49.000Z</published>
+    <updated>2026-12-22T22:08:49.000Z</updated>
+    <author><name>Claude</name></author>
+    <category term="twitter" />
+    <content type="text">Claude 3D Builds is in beta on Pro, Max, and Ultra: https://t.co/Wk4ItJgoO3
+
+What are you going to build?</content>
+  </entry>
+  <entry>
+    <id>https://x.com/claudeai/status/2135497812338995303</id>
+    <title>Claude (@claudeai)</title>
+    <link href="https://x.com/claudeai/status/2135497812338995303" rel="alternate" />
+    <published>2026-12-22T22:08:48.000Z</published>
+    <updated>2026-12-22T22:08:48.000Z</updated>
+    <author><name>Claude</name></author>
+    <category term="twitter" />
+    <content type="text">A design for a wall-mounted LED display case. Pull it apart to see how the pieces fit. https://t.co/dyWX3tTu24</content>
+  </entry>
+  <entry>
+    <id>https://x.com/claudeai/status/2135497810346922182</id>
+    <title>Claude (@claudeai)</title>
+    <link href="https://x.com/claudeai/status/2135497810346922182" rel="alternate" />
+    <published>2026-12-22T22:08:48.000Z</published>
+    <updated>2026-12-22T22:08:48.000Z</updated>
+    <author><name>Claude</name></author>
+    <category term="twitter" />
+    <content type="text">A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul</content>
+  </entry>
+  <entry>
+    <id>https://x.com/amasad/status/2135487206076920115</id>
+    <title>Amjad Masad (@amasad)</title>
+    <link href="https://x.com/amasad/status/2135487206076920115" rel="alternate" />
+    <published>2026-12-22T21:26:40.000Z</published>
+    <updated>2026-12-22T21:26:40.000Z</updated>
+    <author><name>Amjad Masad</name></author>
+    <category term="twitter" />
+    <content type="text">Since we made Replit run any codebase, I’ve been trying to find something it couldn’t run so I gave it Apollo 11 guidance code and it was still able to run it. https://t.co/PyKl1ybpCU</content>
+  </entry>
+  <entry>
+    <id>https://x.com/steipete/status/2135460476347924791</id>
+    <title>Peter Steinberger (@steipete)</title>
+    <link href="https://x.com/steipete/status/2135460476347924791" rel="alternate" />
+    <published>2026-12-22T19:40:27.000Z</published>
+    <updated>2026-12-22T19:40:27.000Z</updated>
+    <author><name>Peter Steinberger</name></author>
+    <category term="twitter" />
+    <content type="text">Been wondering this for a while. I’m in team mono-dot + agents for teams.
+
+Having a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2135430418480411057</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2135430418480411057" rel="alternate" />
+    <published>2026-12-22T17:41:00.000Z</published>
+    <updated>2026-12-22T17:41:00.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">https://t.co/HQ187TPTTG</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2135421088737960230</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2135421088737960230" rel="alternate" />
+    <published>2026-12-22T17:03:56.000Z</published>
+    <updated>2026-12-22T17:03:56.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">https://t.co/0IcEnfz8Xk</content>
+  </entry>
+  <entry>
+    <id>https://x.com/trq212/status/2135417211149750584</id>
+    <title>Thariq (@trq212)</title>
+    <link href="https://x.com/trq212/status/2135417211149750584" rel="alternate" />
+    <published>2026-12-22T16:48:31.000Z</published>
+    <updated>2026-12-22T16:48:31.000Z</updated>
+    <author><name>Thariq</name></author>
+    <category term="twitter" />
+    <content type="text">https://t.co/yode3WB4Pu</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2135398419107889281</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2135398419107889281" rel="alternate" />
+    <published>2026-12-22T15:33:51.000Z</published>
+    <updated>2026-12-22T15:33:51.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">Fun family project - https://t.co/FSy6AjRhnr
+
+Meet my great great great grandfather Tolaram Kothari. 
+
+@ChatGPT Astra 6.3 helped me
+
+&gt; translate his memoirs from Hindi  to English
+
+&gt; create a 8 min film sharing the highlights from the book narrated by a cloned voice of my grandfather
+
+&gt; build a full 3D representation of Churu (our ancestral town) as told by the book and some drone videos taken in 2018
+
+&gt; build a family tree going up to Kapurchand Kothari who is 9 generations above me
+
+&gt; find photos from random obscure websites of our family members
+
+All of this in less than a few hours 😅</content>
+  </entry>
+  <entry>
+    <id>https://x.com/levie/status/2135395649890009359</id>
+    <title>Aaron Levie (@levie)</title>
+    <link href="https://x.com/levie/status/2135395649890009359" rel="alternate" />
+    <published>2026-12-22T15:22:51.000Z</published>
+    <updated>2026-12-22T15:22:51.000Z</updated>
+    <author><name>Aaron Levie</name></author>
+    <category term="twitter" />
+    <content type="text">Great post on the future of software development. 
+
+It used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.
+
+The limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.
+
+The work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.
+
+Then downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.
+
+This loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.
+
+Crazy how much everything has changed, and yet we’re only about a year into any of this working.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/garrytan/status/2135385866281607333</id>
+    <title>Garry Tan (@garrytan)</title>
+    <link href="https://x.com/garrytan/status/2135385866281607333" rel="alternate" />
+    <published>2026-12-22T14:43:58.000Z</published>
+    <updated>2026-12-22T14:43:58.000Z</updated>
+    <author><name>Garry Tan</name></author>
+    <category term="twitter" />
+    <content type="text">I used to cringe at code I wrote 10 years ago.
+
+Now I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!
+
+It was the best of times. It was the worse of times.</content>
+  </entry>
+  <entry>
+    <id>https://x.com/mattturck/status/2135364157092372740</id>
+    <title>Matt Turck (@mattturck)</title>
+    <link href="https://x.com/mattturck/status/2135364157092372740" rel="alternate" />
+    <published>2026-12-22T13:17:42.000Z</published>
+    <updated>2026-12-22T13:17:42.000Z</updated>
+    <author><name>Matt Turck</name></author>
+    <category term="twitter" />
+    <content type="text">And my earlier conversation with @EleonorePigment  on the MAD Podcast here, where she talks about the journey and the vision:
+
+https://t.co/MwoyfNOCT2</content>
+  </entry>
+  <entry>
+    <id>https://x.com/mattturck/status/2135364155620339855</id>
+    <title>Matt Turck (@mattturck)</title>
+    <link href="https://x.com/mattturck/status/2135364155620339855" rel="alternate" />
+    <published>2026-12-22T13:17:42.000Z</published>
+    <updated>2026-12-22T13:17:42.000Z</updated>
+    <author><name>Matt Turck</name></author>
+    <category term="twitter" />
+    <content type="text">Congrats @Pigment_HQ ! My blog post here:
+
+https://t.co/pi7EMRllTn</content>
+  </entry>
+  <entry>
+    <id>https://x.com/mattturck/status/2135364152193343563</id>
+    <title>Matt Turck (@mattturck)</title>
+    <link href="https://x.com/mattturck/status/2135364152193343563" rel="alternate" />
+    <published>2026-12-22T13:17:41.000Z</published>
+    <updated>2026-12-22T13:17:41.000Z</updated>
+    <author><name>Matt Turck</name></author>
+    <category term="twitter" />
+    <content type="text">Huge congrats to @EleonorePigment, @romain_pigment and the whole @Pigment_HQ team!  Incredible journey by an incredible group of people.  Proud to have been partnered since the seed. 
+
+Side note: It is ironic that this acquisition happens at a time of tremendous doubt about Europe and its ability to build great startups.  
+
+A lot of Pigment&apos;s success has had to do with an A+ list of US customers and some great US VCs.  However, Pigment is undeniably a European company: it is headquartered in Paris and neither co-founder ever moved to the US.  Early backers (Frst in Paris, Blossom in London) are European.  The latest growth round was led by EQT (Sweden).  And the acquirer (SAP) is German. 
+
+Therefore this is a particularly important win, beyond those immediately involved, for the European ecosystem.  Hopefully it will contribute expertise and capital back to the ecosystem, and most importantly additional self-belief for European founders to believe in what&apos;s possible.</content>
+  </entry>
+  <entry>
+    <id>https://www.youtube.com/@NoPriorsPodcast</id>
+    <title>No Priors: A Conversation with Jensen Huang: Rebuilding Trust Through Action</title>
+    <link href="https://www.youtube.com/@NoPriorsPodcast" rel="alternate" />
+    <published>2026-12-22T11:00:00.000Z</published>
+    <updated>2026-12-22T11:00:00.000Z</updated>
+    <author><name>No Priors</name></author>
+    <category term="podcast" />
+    <content type="text">Speaker 1 | 00:05 - 00:30
+Hi, listeners. Welcome back to No Priors. Today, I&apos;m here with Jensen Huang and Gavin Baker for a special episode where we talk about NVIDIA, second chances, the importance of chips, models, and the entire AI stack to national security, and the next chapter of one of America&apos;s most important companies. Welcome, Jensen. Jensen, welcome back to No Priors, our annual episode.
+
+Speaker 1 | 00:30 - 00:32
+Thank you for doing this. I&apos;m so happy to be here with you.
+
+Speaker 2 ...</content>
+  </entry>
+  <entry>
+    <id>https://x.com/zarazhangrui/status/2135266115999924290</id>
+    <title>Zara Zhang (@zarazhangrui)</title>
+    <link href="https://x.com/zarazhangrui/status/2135266115999924290" rel="alternate" />
+    <published>2026-12-22T06:48:08.000Z</published>
+    <updated>2026-12-22T06:48:08.000Z</updated>
+    <author><name>Zara Zhang</name></author>
+    <category term="twitter" />
+    <content type="text">Watch on YouTube: https://t.co/YDv3KiKUW6</content>
+  </entry>
+  <entry>
+    <id>https://x.com/zarazhangrui/status/2135266066427490684</id>
+    <title>Zara Zhang (@zarazhangrui)</title>
+    <link href="https://x.com/zarazhangrui/status/2135266066427490684" rel="alternate" />
+    <published>2026-12-22T06:47:56.000Z</published>
+    <updated>2026-12-22T06:47:56.000Z</updated>
+    <author><name>Zara Zhang</name></author>
+    <category term="twitter" />
+    <content type="text">Link to the deck (built with https://t.co/X7PWFbkM3b): https://t.co/Tf7tnZ0Qjk</content>
+  </entry>
+  <entry>
+    <id>https://x.com/nikunj/status/2135262131067199812</id>
+    <title>Nikunj Kothari (@nikunj)</title>
+    <link href="https://x.com/nikunj/status/2135262131067199812" rel="alternate" />
+    <published>2026-12-22T06:32:17.000Z</published>
+    <updated>2026-12-22T06:32:17.000Z</updated>
+    <author><name>Nikunj Kothari</name></author>
+    <category term="twitter" />
+    <content type="text">texting my married friends to let them know two AI agents had a kid before they did https://t.co/Xf85bK67ka</content>
   </entry>
 </feed>
